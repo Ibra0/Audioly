@@ -1,0 +1,425 @@
+.voicelist {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  grid-template-columns: auto;
+  grid-template-rows: 15rem 30rem 10rem auto;
+  margin-bottom: 20rem;
+  @media only screen and (max-width: 60rem) {
+    grid-template-rows: 15rem 40rem auto;
+  }
+  &__text {
+    display: grid;
+    grid-row: 1;
+    grid-column: 1;
+    justify-self: start;
+    font-size: 5rem;
+    font-weight: 500;
+    font-family: $font-logo;
+    align-self: center;
+    margin-left: 1rem;
+  }
+
+  &__generCard {
+    grid-row: 2;
+    display: flex;
+    align-self: center;
+    gap: 2rem;
+    margin-left: 1rem;
+    @media only screen and (max-width: 60rem) {
+      flex-direction: column;
+      //margin-top: 20rem;
+      display: grid;
+      grid-template-columns: 7rem 7rem;
+    }
+
+    &__generCardArea {
+      background-color: #ffffff;
+      border-radius: 1rem;
+      box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+      width: 20rem;
+      height: 20rem;
+      border: solid 1px #ede9e9;
+      display: grid;
+      justify-content: center;
+      cursor: pointer;
+      &:hover {
+        background-color: #ede9e9;
+        scale: 1.1;
+      }
+
+      @media only screen and (max-width: 100rem) {
+        width: 15rem;
+        height: 15rem;
+      }
+      @media only screen and (max-width: 85rem) {
+        width: 13rem;
+        height: 13rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        width: 11rem;
+        height: 11rem;
+      }
+
+      @media only screen and (max-width: 70rem) {
+        width: 9rem;
+        height: 9rem;
+      }
+      @media only screen and (max-width: 60rem) {
+        width: 8rem;
+        height: 8rem;
+      }
+
+      &__img {
+        width: 13rem;
+        height: 13rem;
+        @media only screen and (max-width: 100rem) {
+          width: 7rem;
+          height: 7rem;
+          margin-top: 1rem;
+        }
+        @media only screen and (max-width: 70rem) {
+          width: 5rem;
+          height: 5rem;
+          margin-top: 1rem;
+          margin-bottom: 0.5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 4rem;
+          height: 4rem;
+          margin-top: 1rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+      &__img--2 {
+        width: 13rem;
+        height: 13rem;
+        margin-left: 2.5rem;
+        @media only screen and (max-width: 100rem) {
+          width: 7rem;
+          height: 7rem;
+          margin-top: 1rem;
+          margin-left: 1.5rem;
+        }
+        @media only screen and (max-width: 70rem) {
+          width: 5rem;
+          height: 5rem;
+          margin-top: 1rem;
+          margin-left: 1.5rem;
+          margin-bottom: 0.5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 4rem;
+          height: 4rem;
+          margin-top: 1rem;
+          margin-left: 1rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+      &__img--3 {
+        width: 12rem;
+        height: 12rem;
+        margin-top: 1rem;
+        @media only screen and (max-width: 100rem) {
+          width: 7rem;
+          height: 7rem;
+          margin-top: 1rem;
+        }
+        @media only screen and (max-width: 70rem) {
+          width: 5rem;
+          height: 5rem;
+          margin-top: 1rem;
+          margin-bottom: 0.5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 4rem;
+          height: 4rem;
+          margin-top: 1rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+      &__img--4 {
+        width: 12rem;
+        height: 12rem;
+        margin-left: 2rem;
+        margin-top: 1rem;
+        @media only screen and (max-width: 100rem) {
+          width: 7rem;
+          height: 7rem;
+          margin-left: 1rem;
+        }
+        @media only screen and (max-width: 70rem) {
+          width: 5rem;
+          height: 5rem;
+          margin-left: 1rem;
+          margin-bottom: 0.5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 4rem;
+          height: 4rem;
+          margin-left: 1rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+      &__img--5 {
+        width: 12rem;
+        height: 12rem;
+        margin-left: 1rem;
+        margin-top: 1rem;
+        @media only screen and (max-width: 100rem) {
+          width: 7rem;
+          height: 7rem;
+          margin-left: 0rem;
+        }
+        @media only screen and (max-width: 70rem) {
+          width: 5rem;
+          height: 5rem;
+          margin-bottom: 0.5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 4rem;
+          height: 4rem;
+          margin-bottom: 0.5rem;
+        }
+      }
+      &__text {
+        font-size: 3rem;
+        font-family: $font-logo;
+        font-weight: 500;
+        margin-bottom: 3rem;
+        @media only screen and (max-width: 100rem) {
+          font-size: 1.5rem;
+          font-family: $font-logo;
+          font-weight: 500;
+          margin-bottom: 3rem;
+          justify-self: center;
+        }
+        @media only screen and (max-width: 70rem) {
+          font-size: 1.3rem;
+          font-family: $font-logo;
+          font-weight: 500;
+          margin-bottom: 3rem;
+          justify-self: center;
+        }
+        @media only screen and (max-width: 60rem) {
+          font-size: 1rem;
+          font-family: $font-logo;
+          font-weight: 500;
+          margin-bottom: 3rem;
+          justify-self: center;
+        }
+      }
+    }
+  }
+  &__filter{
+    width: 30rem;
+    
+  }
+  &__search {
+    grid-row: 3;
+    width: 70rem;
+    height: 5rem;
+    margin-left: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    align-self: center;
+    @media only screen and (max-width: 75rem) {
+      width: 30rem;
+    }
+    &__input {
+      display: flex;
+      box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.1);
+      background-color: rgb(255, 255, 255);
+      border: solid 1px rgb(228, 227, 227);
+      width: 55rem;
+      margin-left: 1rem;
+      border-radius: 1rem;
+      padding: 1rem;
+      align-items: center;
+      @media only screen and (max-width: 75rem) {
+        width: 30rem;
+      }
+      @media only screen and (max-width: 60rem) {
+        width: 15rem;
+      }
+      &__text {
+        outline: none;
+        margin-left: 1rem;
+        width: 55rem;
+        font-size: 1.5rem;
+        font-family: $font-logo;
+        border: none;
+        @media only screen and (max-width: 75rem) {
+          width: 30rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 11rem;
+        }
+      }
+    }
+    &__svg {
+      width: 2rem;
+      height: 2rem;
+      margin-left: 1rem;
+      margin-top: 0.5rem;
+    }
+    &__filterbutton {
+      border: solid 1px rgb(231, 228, 228);
+      justify-self: center;
+      align-self: center;
+      align-items: center;
+      margin-left: 1rem;
+      background-color: transparent;
+      display: flex;
+      border-radius: 1rem;
+      padding: 1rem;
+      padding-right: 2rem;
+      cursor: pointer;
+      @media only screen and (max-width: 60rem) {
+        display: none;
+      }
+      &:hover {
+        background-color: rgb(237, 237, 237);
+      }
+      &:focus {
+        border: solid 1px rgb(173, 172, 172);
+      }
+      &__text {
+        font-size: 1.5rem;
+        font-family: $font-body;
+        font-weight: 400;
+        margin-left: 1rem;
+      }
+      &__svg {
+        width: 2rem;
+        height: 2rem;
+      }
+    }
+
+    &__voiceCloneButton {
+      display: flex;
+      white-space: nowrap;
+      background-color: rgb(0, 0, 0);
+      color: #ffffff;
+      font-size: 1.5rem;
+      font-family: $font-body;
+      font-weight: 500;
+      padding: 0.8rem;
+      margin-left: 1rem;
+      border-radius: 1rem;
+      border: none;
+      @media only screen and (max-width: 60rem) {
+        display: none;
+      }
+      cursor: pointer;
+      &:hover {
+        background-color: rgb(75, 75, 76);
+      }
+    }
+  }
+  &__voiceListArea {
+    grid-row: 4;
+    &__button {
+      display: flex;
+
+      justify-self: start;
+      align-items: center;
+      height: 5rem;
+      width: 70vw;
+      border: none;
+      background-color: transparent;
+      border-radius: 2rem;
+      margin-bottom: 2rem;
+      margin-left: 1rem;
+      cursor: pointer;
+      &:hover {
+        background-color: rgb(244, 241, 241);
+      }
+      &__text {
+        font-size: 1.4rem;
+        font-weight: 600;
+        font-family: $font-body;
+        justify-self: start;
+        margin-left: 2rem;
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+      }
+      &__gener {
+        font-family: $font-body;
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-left: 2rem;
+        color: darkgrey;
+        text-decoration: none;
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+        &:hover {
+          border-bottom: solid 1px black;
+        }
+      }
+
+      &__gender {
+        font-family: $font-body;
+        font-size: 1.2rem;
+        font-weight: 500;
+        margin-left: 2rem;
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+      }
+      &__flagarea {
+        display: none;
+        background-color: #ffffff;
+        border-radius: 1rem;
+        box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+        width: 10rem;
+        height: 20rem;
+        border: solid 1px #ede9e9;
+        translate: -6rem 11.5rem;
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+        &__flag {
+          width: 3rem;
+          height: 3rem;
+          @media only screen and (max-width: 60rem) {
+            display: none;
+          }
+        }
+        &__flag:hover ~ & {
+          display: block;
+        }
+      }
+
+      &__img {
+        width: 3rem;
+        height: 3rem;
+        justify-self: start;
+        border-radius: 50%;
+        margin-left: 2rem;
+      }
+      &__svg {
+        width: 2rem;
+        height: 2rem;
+      }
+      &__audio {
+        display: none;
+      }
+    }
+  }
+}
+
+.fi_flag {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  //@media (max-width: 60rem) {
+  //  width: 2rem;
+  //  height: 2rem;
+  //}
+}

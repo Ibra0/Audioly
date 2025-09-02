@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="shortcut icon" type="image/png" href="img/stop.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <title>Audioly | Voice Isolator</title>
+  </head>
+  <body>
+    <div class="studio">
+      <div class="miniSidebar" id="miniSidebar">
+        <div class="miniSidebar__img">
+          <img class="miniSidebar__img__size" src="img/stop.png" alt="" />
+        </div>
+        <div class="miniSidebar__svg">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="miniSidebar__svg__svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="miniSidebar__svg__svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0ZM3.75 12h.007v.008H3.75V12Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm-.375 5.25h.007v.008H3.75v-.008Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"
+            />
+          </svg>
+          <embed
+            style="cursor: pointer"
+            class="miniSidebar__svg__img"
+            src="img/text.png"
+          />
+          <embed
+            class="miniSidebar__svg__img"
+            src="img/icons8-speech-to-text-30.png"
+          />
+          <embed class="miniSidebar__svg__img" src="img/Voice.png" />
+          <embed
+            class="miniSidebar__svg__img"
+            src="img/microphone-voice-audio-tool-with-cord-svgrepo-com.svg"
+          />
+          <embed class="miniSidebar__svg__img" src="img/voicecleaning.png" />
+          <embed class="miniSidebar__svg__img" src="img/audio_17414922.png" />
+          <embed
+            class="miniSidebar__svg__img"
+            src="img/translation_12631781.png"
+          />
+          <embed class="miniSidebar__svg__img" src="img/cc.png" />
+        </div>
+      </div>
+      <div class="sidebar" id="sidebar">
+        <!--
+        <div class="sidebar__logoSize">Audioly</div>
+        -->
+        <a class="sidebar__logoSize" href="">Audioly</a>
+        <button class="sidebar__open" id="book">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"
+            />
+          </svg>
+        </button>
+
+        <div class="sidebar__optionButton">
+          <button class="sidebar__optionButton__button" id="homeButton">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="sidebar__optionButton__button__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+              />
+            </svg>
+            <span class="sidebar__optionButton__button__text">Home</span>
+          </button>
+          <button class="sidebar__optionButton__button" id="voicelist">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="sidebar__optionButton__button__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0ZM3.75 12h.007v.008H3.75V12Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm-.375 5.25h.007v.008H3.75v-.008Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"
+              />
+            </svg>
+
+            <span class="sidebar__optionButton__button__text">voice list</span>
+          </button>
+
+          <button class="sidebar__optionButton__button" id="texttospeech">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/text.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >text to speech</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="speechtotext">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/icons8-speech-to-text-30.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >speech to text</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="voiceover">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/Voice.png"
+            />
+            <span class="sidebar__optionButton__button__text">voice over</span>
+          </button>
+          <button class="sidebar__optionButton__button" id="voicecloning">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/microphone-voice-audio-tool-with-cord-svgrepo-com.svg"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >voice cloning</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="voiceisolator">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/voicecleaning.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >voice isolator</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="voicedesign">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/audio_17414922.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >voice design</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="voicedubbing">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/translation_12631781.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >voice dubbing</span
+            >
+          </button>
+          <button class="sidebar__optionButton__button" id="addvideosubtitle">
+            <embed
+              class="sidebar__optionButton__button__svg"
+              src="img/cc.png"
+            />
+            <span class="sidebar__optionButton__button__text"
+              >add video subtitle</span
+            >
+          </button>
+        </div>
+        <div class="sidebar__account">
+          <div class="sidebar__account">
+            <button id="myAccountButton" class="sidebar__account__button">
+              <embed
+                class="sidebar__account__button__svg"
+                src="img/users/<%= user.photo %>"
+                type=""
+              />
+                
+              <span class="sidebar__account__button__text">My Account</span>
+
+              <div id="arrowDown" class="sidebar__account__button__arrow">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m19.5 8.25-7.5 7.5-7.5-7.5"
+                  />
+                </svg>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="sidebar__drowpmenu" id="dropdown">
+          <a class="sidebar__drowpmenu__text" href="">Profile</a>
+          <a class="sidebar__drowpmenu__text" href="">Usage</a>
+          <a class="sidebar__drowpmenu__text" href="">Subscription</a>
+          <a class="sidebar__drowpmenu__text" href="">Documentation</a>
+          <a class="sidebar__drowpmenu__text" href="">Terms and privacy</a>
+          <a class="sidebar__drowpmenu__text" href="">
+            <div class="sidebar__drowpmenu__svg">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9"
+                />
+              </svg>
+            </div>
+            Signout</a
+          >
+        </div>
+      </div>
+
+      <div class="voiceisolator">
+        <div class="voiceisolator__title">Voice Isolator</div>
+
+        <div class="voiceisolator__container">
+          <div class="voiceisolator__container__upload">
+            <button
+              class="voiceisolator__container__upload__microphoneRecordButton"
+              id="record"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="voiceisolator__container__upload__microphoneRecordButton__svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z"
+                />
+              </svg>
+            </button>
+            <button
+              class="voiceisolator__container__upload__microphoneStopButton"
+              id="stop"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="red"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="voiceisolator__container__upload__microphoneStopButton__svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+                />
+              </svg>
+            </button>
+            <button
+              class="voiceisolator__container__upload__microphonePauseButton"
+              id="pause"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="voiceisolator__container__upload__microphonePauseButton__svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+                />
+              </svg>
+            </button>
+            <div class="voiceisolator__container__upload__OR">OR</div>
+            <form id="studioVoiceIsolatorForm">
+              <label
+                for="studioVoiceIsolatorFile"
+                id="studioVoiceIsolatorUpload"
+                class="voiceisolator__container__upload__button"
+                >Upload</label
+              >
+
+              <input
+                id="studioVoiceIsolatorFile"
+                type="file"
+                class="voiceisolator__container__upload__input"
+                accept="audio/*"
+              />
+            </form>
+          </div>
+
+          <div class="voiceisolator__container__AudioFile">
+            <span
+              class="voiceisolator__container__AudioFile__durationText"
+              id="studioVoiceIsolatorAudioCurrentTime"
+            >
+              0:00
+            </span>
+            <div class="voiceisolator__container__AudioFile__borderBottom">
+              <div
+                class="progress-container"
+                id="studioVoiceIsolatorprogress-container"
+              >
+                <div
+                  class="progress-bar"
+                  id="studioVoiceIsolatorprogress-bar"
+                ></div>
+              </div>
+            </div>
+            <span
+              class="voiceisolator__container__AudioFile__durationText"
+              id="studioVoiceIsolatorAudioDuration"
+            >
+              0:00
+            </span>
+          </div>
+
+          <div class="voiceisolator__container__third_row__playDownloadArea">
+            <audio
+              class="voiceisolator__container__third_row__playDownloadArea__audio"
+              id="studioVoiceIsolatoraudiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+            <button
+              class="voiceisolator__container__third_row__playDownloadArea__playButton"
+              id="studioVoiceIsolatorPlay"
+              onclick="VoiceIsolatortogglePlay()"
+            >
+              <embed
+                id="studioVoiceIsolatorplayAudioSvg"
+                class="voiceisolator__container__third_row__playDownloadArea__playButton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+
+            <button
+              class="voiceisolator__container__third_row__playDownloadArea__downloadSVG"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                id="studioVoiceIsolatorDownloadAudio"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="js/studio/openCloseSideBar.js"></script>
+  <script src="js/studio/dropDownMenu.js"></script>
+  <script src="js/studio/selectFeatures/selectVoiceIsolator.js"></script>
+  <script src="js/studio/voiceIsolator/VCplayPause.js"></script>
+  <script src="js/studio/voiceIsolator/uploadAudio.js"></script>
+  <script src="js/studio/voiceIsolator/VCrecordAudio.js"></script>
+  <script src="js/studio/voiceIsolator/downloadFile.js"></script>
+  <script src="js/studio/voiceIsolator/deletefiles.js"></script>
+</html>

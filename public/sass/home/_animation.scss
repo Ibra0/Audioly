@@ -1,0 +1,61 @@
+@keyframes glow {
+  0% {
+    color: #fff;
+  }
+
+  20% {
+    color: black;
+  }
+
+  30% {
+    color: black;
+  }
+  40% {
+    color: black;
+  }
+  50% {
+    color: black;
+  }
+  60% {
+    color: black;
+  }
+  70% {
+    color: black;
+  }
+  80% {
+    color: black;
+  }
+  90% {
+    color: black;
+  }
+  100% {
+    color: black;
+  }
+}
+
+@keyframes wave {
+  0% {
+    transform: translate(-50%, -75%) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-50%, -75%) rotate(360deg);
+  }
+}
+
+@keyframes move-forever {
+  0% {
+    transform: translate3d(-90px, 0, 0);
+  }
+  100% {
+    transform: translate3d(85px, 0, 0);
+  }
+}
+/*Shrinking for mobile*/
+@media (max-width: 768px) {
+  .onde {
+    height: 40px;
+    min-height: 40px;
+  }
+}
+

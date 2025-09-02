@@ -1,0 +1,68 @@
+.font__logo {
+  font-family: $font-logo;
+  color: black;
+  font-size: 5rem;
+  padding: 1rem;
+  font-weight: 700;
+  -webkit-animation: glow 10s ease-in-out infinite alternate;
+  -moz-animation: glow 10s ease-in-out infinite alternate;
+  animation: glow 10s ease-in infinite;
+  @media (max-width: 60rem) {
+    font-size: 1.8rem;
+  }
+}
+
+.font-header-features {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: $font-body;
+  font-size: 1.8rem;
+  font-weight: 900;
+  background-color: transparent;
+  border: none;
+  color: rgb(0, 0, 0);
+  @media (max-width: 60rem) {
+    font-size: 1.3rem;
+  }
+}
+
+.font-features-features {
+  font-family: $font-body;
+  font-size: 1rem;
+  font-weight: 700;
+  @media (max-width: 60rem) {
+    font-size: 0.5rem;
+  }
+}
+
+.font-login-signup-features-features {
+  font-family: $font-body;
+  font-size: 1.8rem;
+  font-weight: 300;
+  text-decoration: none;
+  @media (max-width: 60rem) {
+    font-size: 1.5rem;
+  }
+}
+
+.font-features-textarea {
+  font-family: $font-body;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.font-features-TTS-langs {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: darkgray;
+  @media (max-width: 60rem) {
+    font-size: 1rem;
+  }
+}
+.font-Studio-TTS-langs {
+  font-size: 1.5rem;
+  color: darkgray;
+  @media (max-width: 60rem) {
+    font-size: 1rem;
+  }
+}

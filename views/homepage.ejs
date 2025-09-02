@@ -1,0 +1,2040 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="shortcut icon" type="image/png" href="img/stop.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Audioly</title>
+  </head>
+  <body>
+    <div class="header">
+      <div class="header__logo font__logo">AUDIOLY</div>
+
+      <div class="header__products font-header-features">
+        <a class="header__products__title"
+          >Products
+
+          <img
+            class="header__products__icon"
+            src="img/down-arrow-svgrepo-com.png"
+            alt=""
+          />
+        </a>
+
+        <div class="header__products__dropdown">
+          <button
+            id="dropdownTTS"
+            class="header__products__dropdown__button--1"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/text.png"
+            />
+            <a class="header__products__dropdown__link underline" href="#"
+              >Text To Speech</a
+            >
+          </button>
+
+          <button
+            id="dropdownSTT"
+            class="header__products__dropdown__button--1"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/icons8-speech-to-text-30.png"
+            />
+            <a class="header__products__dropdown__link" href="/speechtotext"
+              >Speech To Text</a
+            >
+          </button>
+          <!--
+          
+         <button class="header__products__dropdown__button--1">
+           <embed
+             class="header__products__dropdown__svg-1"
+             src="img/conversationalAI.png"
+           />
+           <a class="header__products__dropdown__link" href="#"
+             >Conversational AI</a
+           >
+         </button>
+         -->
+
+          <button
+            class="header__products__dropdown__button--1"
+            id="dropdownVoiceOver"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/Voice.png"
+            />
+            <a class="header__products__dropdown__link" href="#">Voice Over</a>
+          </button>
+          <button
+            class="header__products__dropdown__button--1"
+            id="dropdownVoiceCloning"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/microphone-voice-audio-tool-with-cord-svgrepo-com.svg"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Voice Cloning</a
+            >
+          </button>
+
+          <button
+            class="header__products__dropdown__button--1"
+            id="dropdownVoiceIsolator"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/voicecleaning.png"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Voice Isolator</a
+            >
+          </button>
+
+          <div class="header__products__dropdown__border--top"></div>
+          <button
+            class="header__products__dropdown__button--1"
+            id="dropdownVoiceDesign"
+          >
+            <embed
+              class="header__products__dropdown__svg-1"
+              src="img/audio_17414922.png"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Voice Design</a
+            >
+          </button>
+
+          <button
+            class="header__products__dropdown__button--2"
+            id="dropdownVoiceDubbing"
+          >
+            <embed
+              class="header__products__dropdown__svg-2"
+              src="img/translation_12631781.png"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Voice Dubbing</a
+            >
+          </button>
+          <button
+            class="header__products__dropdown__button--2"
+            id="dropdownAddVideoSubtitle"
+          >
+            <embed class="header__products__dropdown__svg-2" src="img/cc.png" />
+            <a class="header__products__dropdown__link" href="#"
+              >Add Video Subtitle</a
+            >
+          </button>
+
+          <!--
+          
+          <button class="header__products__dropdown__button--2">
+            <embed
+              class="header__products__dropdown__svg-2"
+              src="img/TTV.png"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Text to Video</a
+            >
+          </button>
+
+          <button class="header__products__dropdown__button--2">
+            <embed
+              class="header__products__dropdown__AvatarSVG-2"
+              src="img/users/alien/alien-f-2.jpg"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Text to Avatar</a
+            >
+          </button>
+
+          <button class="header__products__dropdown__button--2">
+            <embed
+              class="header__products__dropdown__svg-2"
+              src="img/image-alt-text-svgrepo-com.png"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Text to Image</a
+            >
+          </button>
+
+          <button class="header__products__dropdown__button--2">
+            <embed
+              class="header__products__dropdown__svg-2"
+              src="img/text-image-format-svgrepo-com.svg"
+            />
+            <a class="header__products__dropdown__link" href="#"
+              >Image To Text</a
+            >
+          </button>
+          -->
+        </div>
+      </div>
+
+      <a
+        href="#"
+        class="header__pricing font-header-features header__pricing__wave"
+      >
+        <span>Pricing</span>
+      </a>
+
+      <a href="#" class="header__contactus font-header-features">Contact us</a>
+
+      <a href="/login" class="header__login font-login-signup-features-features"
+        >Login</a
+      >
+      <a
+        href="/signup"
+        class="header__signup font-login-signup-features-features"
+        id="signOutButton"
+        >Signup</a
+      >
+    </div>
+
+    <div class="canva">
+      <svg
+        class="canva__onde"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        viewBox="0 24 150 28"
+        preserveAspectRatio="none"
+        shape-rendering="auto"
+      >
+        <defs>
+          <path
+            id="onda"
+            d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352Z"
+          />
+        </defs>
+        <g class="canva__parallaxonde">
+          <use xlink:href="#onda" x="48" y="0" fill="#bfbfbf" />
+          <use xlink:href="#onda" x="48" y="3" fill="#cccccc" />
+          <use xlink:href="#onda" x="48" y="5" fill="#a6a6a6" />
+          <use xlink:href="#onda" x="48" y="7" fill=" #b3b3b3" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="subheader__subheader">AI Voice built for 145 languages</div>
+    <div class="subheader__subheader_text">
+      Generate natural voices with high quality audio and voices variety
+    </div>
+
+    <div class="voices" id="voices">
+      <div class="voices__speaker--1">
+        <img
+          class="voices__speaker--1__img"
+          src="img/users/publicFigures/snoop.jpg"
+          alt=""
+        />
+
+        <div
+          class="voices__speaker--1__svg"
+          id="speaker--1__svg"
+          onclick="speakerTogglePlay_1()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--1__audio"
+          src="audio/checkpoints/voices/snoop.wav"
+          controls
+        ></audio>
+        <div class="voices__text">snoop</div>
+      </div>
+
+      <div class="voices__speaker--2">
+        <img
+          class="voices__speaker--2__img"
+          src="img/users/publicFigures/mask.jpg"
+          alt=""
+        />
+
+        <div
+          class="voices__speaker--2__svg"
+          id="speaker--2__svg"
+          onclick="speakerTogglePlay_2()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--2__audio"
+          src="audio/checkpoints/voices/musk.wav"
+          controls
+        ></audio>
+        <div class="voices__text">Musk</div>
+      </div>
+      <div class="voices__speaker--3">
+        <img
+          class="voices__speaker--3__img"
+          src="img/users/publicFigures/obama.webp"
+          alt=""
+        />
+
+        <div
+          class="voices__speaker--3__svg"
+          id="speaker--3__svg"
+          onclick="speakerTogglePlay_3()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--3__audio"
+          src="audio/checkpoints/voices/obama.wav"
+          controls
+        ></audio>
+        <div class="voices__text">Obama</div>
+      </div>
+
+      <div class="voices__speaker--4">
+        <img
+          class="voices__speaker--4__img"
+          src="img/users/publicFigures/VinDiesel.jpg"
+          alt=""
+        />
+        <div
+          class="voices__speaker--4__svg"
+          id="speaker--4__svg"
+          onclick="speakerTogglePlay_4()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--4__audio"
+          src="audio/checkpoints/voices/VinDiesel.wav"
+          controls
+        ></audio>
+        <div class="voices__text">VinDiesel</div>
+      </div>
+
+      <div class="voices__speaker--5">
+        <img
+          class="voices__speaker--5__img"
+          src="img/users/publicFigures/DiCaprio.jpg"
+          alt=""
+        />
+        <div
+          class="voices__speaker--5__svg"
+          id="speaker--5__svg"
+          onclick="speakerTogglePlay_5()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--5__audio"
+          src="audio/checkpoints/voices/DiCaprio.wav"
+          controls
+        ></audio>
+        <div class="voices__text">DiCaprio</div>
+      </div>
+
+      <div class="voices__speaker--6">
+        <img
+          class="voices__speaker--6__img"
+          src="img/users/alien/alien-f-12.jpg"
+          alt=""
+        />
+        <div
+          class="voices__speaker--6__svg"
+          id="speaker--6__svg"
+          onclick="speakerTogglePlay_6()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--6__audio"
+          src="audio/checkpoints/voices/af_heart.wav"
+          controls
+        ></audio>
+        <div class="voices__text">af_heart</div>
+      </div>
+      <div class="voices__speaker--7">
+        <img
+          class="voices__speaker--7__img"
+          src="img/users/alien/alien-m-1.jpg"
+          alt=""
+        />
+
+        <div
+          class="voices__speaker--7__svg"
+          id="speaker--7__svg"
+          onclick="speakerTogglePlay_7()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--7__audio"
+          src="audio/checkpoints/voices/brain.wav"
+          controls
+        ></audio>
+        <div class="voices__text">Brian</div>
+      </div>
+
+      <div class="voices__speaker--8">
+        <img
+          class="voices__speaker--8__img"
+          src="img/users/alien/alien-f-8.jpg"
+          alt=""
+        />
+        <div
+          class="voices__speaker--8__svg"
+          id="speaker--8__svg"
+          onclick="speakerTogglePlay_8()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+            class="svg_voices"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--8__audio"
+          src="audio/checkpoints/voices/nicole.wav"
+          controls
+        ></audio>
+        <div class="voices__text">Nicole</div>
+      </div>
+      <div class="voices__speaker--9">
+        <img
+          class="voices__speaker--9__img"
+          src="img/users/alien/alien-m-10.jpg"
+          alt=""
+        />
+        <div
+          class="voices__speaker--9__svg"
+          id="speaker--9__svg"
+          onclick="speakerTogglePlay_9()"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="white"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#fff"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"
+            />
+          </svg>
+        </div>
+        <audio
+          class="display-none"
+          id="speaker--9__audio"
+          src="audio/checkpoints/voices/george.wav"
+          controls
+        ></audio>
+        <div class="voices__text">George</div>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="features__buttonsElements">
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--textToSpeech"
+          >
+            <embed class="features__buttonsElements__svg" src="img/text.png" />
+            Text To Speech
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--speechToText"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/icons8-speech-to-text-30.png"
+            />
+            Speech To Text
+          </button>
+        </div>
+        <!--
+       <div>
+         <button
+           class="features__buttonsElements__features__button font-features-features"
+           id="features__button--conversationalai"
+         >
+           <embed
+             class="features__buttonsElements__svg"
+             src="img/conversationalAI.png"
+           />
+           Conversational AI
+         </button>
+       </div>
+       -->
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--voicechanger"
+          >
+            <embed class="features__buttonsElements__svg" src="img/Voice.png" />
+            Voice Over
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--voiceclonning"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/microphone-voice-audio-tool-with-cord-svgrepo-com.svg"
+            />
+            Voice Clonning
+          </button>
+        </div>
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--voicecleaning"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/voicecleaning.png"
+            />
+            Voice Isolator
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--voicedesign"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/audio_17414922.png"
+            />
+            Voice Design
+          </button>
+        </div>
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--videodubbing"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/translation_12631781.png"
+            />
+            Voice Dubbing
+          </button>
+        </div>
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--addvideosubtitle"
+          >
+            <embed class="features__buttonsElements__svg" src="img/cc.png" />
+            Add Video Subtitle
+          </button>
+        </div>
+
+        <!-- 
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--texttovideo"
+          >
+            <embed class="features__buttonsElements__svg" src="img/TTV.png" />
+            Text to Video
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--texttoavatar"
+          >
+            <embed
+              class="features__buttonsElements__AvatarSVG"
+              src="img/users/alien/alien-f-2.jpg"
+            />
+            Text to Avatar
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--texttoimage"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/image-alt-text-svgrepo-com.png"
+            />
+            Text to Image
+          </button>
+        </div>
+
+        <div>
+          <button
+            class="features__buttonsElements__features__button font-features-features"
+            id="features__button--texttoimage"
+          >
+            <embed
+              class="features__buttonsElements__svg"
+              src="img/text-image-format-svgrepo-com.svg"
+            />
+            Image To Text
+          </button>
+        </div>
+        -->
+      </div>
+
+      <div class="features__TextToSpeechWhiteArea" id="text">
+        <div class="features__TextToSpeechWhiteArea__aiGenerateContent">
+          <textarea
+            class="features__TextToSpeechWhiteArea__aiGenerateContent__aiGenerateTextArea"
+            name="inputtext"
+            id="inputAiText"
+            placeholder="AI Generate Content"
+          ></textarea>
+          <button
+            class="features__TextToSpeechWhiteArea__aiGenerateContent__button"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill=""
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__TextToSpeechWhiteArea__aiGenerateContent__button__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="features__TextToSpeechWhiteArea__border--top"></div>
+        <div class="features__TextToSpeechWhiteArea__labeltext">
+          <textarea
+            maxlength="250"
+            placeholder="Or type it to speech it"
+            id="inputTextArea"
+            class="features__TextToSpeechWhiteArea__labeltext__text"
+            onkeyup="charCount(this)"
+            oninput="charCount(this)"
+          ></textarea>
+
+          <div class="wrapper">
+            <button id="btn">Submit</button>
+
+            <button class="wrapper__speedsButton">
+              speed
+              <button class="wrapper__speedControl__button" id="increase">
+                +
+              </button>
+              <button class="wrapper__speedControl__button" id="decrease">
+                -
+              </button>
+            </button>
+            <input
+              id="speedArea"
+              type="text"
+              value="0%"
+              class="wrapper__speedArea"
+            />
+          </div>
+        </div>
+
+        <div class="features__TextToSpeechWhiteArea__border--bottom">
+          <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+
+        <button class="features__TextToSpeechWhiteArea__flagsbutton">
+          <img class="fi fi-us" src="img/flags/us.png" />
+        </button>
+
+        <div class="features__TextToSpeechWhiteArea__featuresLanguageButton">
+          <div
+            class="features__TextToSpeechWhiteArea__featuresLanguageButton__languageArea"
+          ></div>
+        </div>
+
+        <button class="features__TextToSpeechWhiteArea__speakersbutton">
+          <img
+            class="features__TextToSpeechWhiteArea__speakersbutton__img"
+            src="img/users/alien/alien-f-12.jpg"
+            alt=""
+          />
+        </button>
+
+        <div class="features__TextToSpeechWhiteArea__featuresSpeakersButton">
+          <div
+            class="features__TextToSpeechWhiteArea__featuresSpeakersButton__speakersArea"
+          ></div>
+        </div>
+
+        <div
+          class="features__TextToSpeechWhiteArea__featuresPublicSpeakersButton"
+        >
+          <div
+            class="features__TextToSpeechWhiteArea__featuresPublicSpeakersButton__speakersArea"
+          ></div>
+        </div>
+        <div class="features__TextToSpeechWhiteArea__featuresPlayButton">
+          <div
+            class="features__TextToSpeechWhiteArea__featuresPlayButton__buttonArea"
+            id="textCharCount"
+          >
+            <span id="textcount">0</span>/ 250
+
+            <audio
+              class="features__TextToSpeechWhiteArea__featuresPlayButton__buttonArea__audio"
+              id="audiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__TextToSpeechWhiteArea__featuresPlayButton__buttonArea__playbutton"
+              id="playPauseButton"
+            >
+              <embed
+                id="playAudioSvg"
+                class="features__TextToSpeechWhiteArea__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__TextToSpeechWhiteArea__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="TTSDownloadAudio"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__SpeechToTextWhiteArea" id="speech">
+        <div class="features__TextToSpeechWhiteArea__border--top"></div>
+        <div class="features__SpeechToTextWhiteArea__STTUploadArea">
+          <button
+            class="features__SpeechToTextWhiteArea__STTUploadArea__microphoneRecordButton"
+            id="record"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__STTUploadArea__microphoneRecordButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__STTUploadArea__microphoneStopButton"
+            id="stop"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="red"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__STTUploadArea__microphoneStopButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__STTUploadArea__microphonePauseButton"
+            id="pause"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__STTUploadArea__microphonePauseButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+              />
+            </svg>
+          </button>
+
+          <span class="features__SpeechToTextWhiteArea__STTUploadArea__OR"
+            >OR</span
+          >
+          <form>
+            <label for="file" id="STTSubmit">Upload</label>
+
+            <input
+              id="file"
+              type="file"
+              name="file"
+              accept="audio/*"
+              class="display-none"
+            />
+          </form>
+        </div>
+
+        <div id="STT" class="features__SpeechToTextWhiteArea__audioFiles"></div>
+        <div class="features__SpeechToTextWhiteArea__downloadbutton">
+          <button
+            class="features__SpeechToTextWhiteArea__downloadbutton__button"
+            id="SttSrtDownloadButton"
+          >
+            SRT
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__downloadbutton__button__svg"
+              id="SRTDownloadSubtitle"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__downloadbutton__button"
+            id="SttVTTDownloadButton"
+          >
+            VTT
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__downloadbutton__button__svg"
+              id="VTTDownloadSubtitle"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__downloadbutton__button"
+            id="SttJsonDownloadButton"
+          >
+            JSON
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__downloadbutton__button__svg"
+              id="JSONDownloadSubtitle"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__downloadbutton__button"
+            id="SttTSVDownloadButton"
+          >
+            TSV
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__downloadbutton__button__svg"
+              id="TSVDownloadSubtitle"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__SpeechToTextWhiteArea__downloadbutton__button"
+            id="SttTXTDownloadButton"
+          >
+            TXT
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__SpeechToTextWhiteArea__downloadbutton__button__svg"
+              id="TXTDownloadSubtitle"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="features__SpeechToTextWhiteArea__labeltext">
+          <textarea
+            placeholder="read the text here"
+            id="SpeechToTextArea"
+            class="features__SpeechToTextWhiteArea__labeltext__text"
+            onkeyup="STTcharCount(this)"
+            oninput="STTcharCount(this)"
+          ></textarea>
+        </div>
+
+        <div class="features__SpeechToTextWhiteArea__border--bottom">
+          <div class="progress-container" id="STTprogress-container">
+            <div class="progress-bar" id="STTprogress-bar"></div>
+          </div>
+        </div>
+
+        <button class="features__SpeechToTextWhiteArea__flagsbutton">
+          <span class="fi-button fi-us"></span>
+          <div
+            class="features__SpeechToTextWhiteArea__featuresLanguageButton__languageArea__languageButton__text"
+          >
+            English
+          </div>
+        </button>
+
+        <div class="features__SpeechToTextWhiteArea__featuresLanguageButton">
+          <div
+            class="features__SpeechToTextWhiteArea__featuresLanguageButton__languageArea"
+          ></div>
+        </div>
+
+        <button id="translate">
+          Translate
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m10.5 21 5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 0 1 6-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 0 1-3.827-5.802"
+            />
+          </svg>
+        </button>
+        <div class="features__SpeechToTextWhiteArea__featuresPlayButton">
+          <div
+            class="features__SpeechToTextWhiteArea__featuresPlayButton__buttonArea"
+            id="textCharCount"
+          >
+            <span id="STTtextcount">0</span>/ 500
+
+            <audio
+              class="features__SpeechToTextWhiteArea__featuresPlayButton__buttonArea__audio"
+              id="SSTaudiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__SpeechToTextWhiteArea__featuresPlayButton__buttonArea__playbutton"
+              onclick="STTtogglePlay()"
+            >
+              <embed
+                id="STTplayAudioSvg"
+                class="features__SpeechToTextWhiteArea__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+            <div class="tooltip-container" data-tooltip="Copy">
+              <embed
+                src="img/icons8-copy-32.png"
+                id="STTTextField"
+                class="features__SpeechToTextWhiteArea__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__voiceCleaning" id="cleaning">
+        <div class="features__voiceCleaning__labeltext">
+          <button
+            class="features__voiceCleaning__labeltext__microphoneRecordButton"
+            id="VCrecord"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceCleaning__labeltext__microphoneRecordButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceCleaning__labeltext__microphoneStopButton"
+            id="VCstop"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="red"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceCleaning__labeltext__microphoneStopButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceCleaning__labeltext__microphonePauseButton"
+            id="VCpause"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceCleaning__labeltext__microphonePauseButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+              />
+            </svg>
+          </button>
+
+          <span class="features__voiceCleaning__labeltext__OR">OR</span>
+          <form id="VCForm">
+            <label for="VCfile" id="VCSubmit">Upload</label>
+            <input
+              id="VCfile"
+              type="file"
+              name="VCfile"
+              accept="audio/*"
+              class="display-none"
+            />
+          </form>
+        </div>
+
+        <div id="VCAudio" class="features__voiceCleaning__audioFiles"></div>
+
+        <div class="features__voiceCleaning__border--bottom">
+          <div class="progress-container" id="VCprogress-container">
+            <div class="progress-bar" id="VCprogress-bar"></div>
+          </div>
+        </div>
+
+        <div class="features__voiceCleaning__featuresPlayButton">
+          <div
+            class="features__voiceCleaning__featuresPlayButton__buttonArea"
+            id="VCtextCharCount"
+          >
+            <audio
+              class="features__voiceCleaning__featuresPlayButton__buttonArea__audio"
+              id="VCaudiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__voiceCleaning__featuresPlayButton__buttonArea__playbutton"
+              onclick="VCtogglePlay()"
+            >
+              <embed
+                id="VCplayAudioSvg"
+                class="features__voiceCleaning__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceCleaning__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="VCDownloadAudio"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__voiceChanger" id="changer">
+        <div class="features__voiceChanger__labeltext">
+          <button
+            class="features__voiceChanger__labeltext__microphoneRecordButton"
+            id="VChangerrecord"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceChanger__labeltext__microphoneRecordButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceChanger__labeltext__microphoneStopButton"
+            id="VChangerstop"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="red"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceChanger__labeltext__microphoneStopButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceChanger__labeltext__microphonePauseButton"
+            id="VChangerpause"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceChanger__labeltext__microphonePauseButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+              />
+            </svg>
+          </button>
+
+          <span class="features__voiceChanger__labeltext__OR">OR</span>
+          <form id="VChangerForm">
+            <label
+              for="VChangerfile"
+              class="features__voiceChanger__labeltext__uploadButton"
+              id="VChangerSubmit"
+              >Upload</label
+            >
+            <input
+              id="VChangerfile"
+              type="file"
+              name="VChangerfile"
+              accept="audio/*"
+              class="display-none"
+            />
+          </form>
+        </div>
+
+        <div
+          id="VChangerAudio"
+          class="features__voiceChanger__audioFiles"
+        ></div>
+
+        <div class="features__voiceChanger__border--bottom">
+          <div class="progress-container" id="VChangerprogress-container">
+            <div class="progress-bar" id="VChangerprogress-bar"></div>
+          </div>
+        </div>
+
+        <button class="features__voiceChanger__flagsbutton">
+          <span class="fi-button fi-us"></span>
+        </button>
+
+        <div class="features__voiceChanger__featuresLanguageButton">
+          <div
+            class="features__voiceChanger__featuresLanguageButton__languageArea"
+          ></div>
+        </div>
+
+        <button class="features__voiceChanger__speakersbutton">
+          <img
+            class="features__voiceChanger__speakersbutton__img"
+            src="img/users/alien/alien-f-12.jpg"
+            alt=""
+          />
+        </button>
+
+        <div class="features__voiceChanger__featuresSpeakersButton">
+          <div
+            class="features__voiceChanger__featuresSpeakersButton__speakersArea"
+          ></div>
+        </div>
+
+        <div class="features__voiceChanger__featuresPlayButton">
+          <div
+            class="features__voiceChanger__featuresPlayButton__buttonArea"
+            id="VChangertextCharCount"
+          >
+            <audio
+              class="features__voiceChanger__featuresPlayButton__buttonArea__audio"
+              id="VChangeraudiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__voiceChanger__featuresPlayButton__buttonArea__playbutton"
+              onclick="VChangertogglePlay()"
+            >
+              <embed
+                id="VChangerplayAudioSvg"
+                class="features__voiceChanger__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceChanger__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="VChangerDownloadAudio"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__voiceDubbing" id="dubbing">
+        <div class="features__voiceDubbing__labeltext">
+          <button
+            class="features__voiceDubbing__labeltext__microphoneRecordButton"
+            id="voiceDubbingrecord"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceDubbing__labeltext__microphoneRecordButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 18.75a6 6 0 0 0 6-6v-1.5m-6 7.5a6 6 0 0 1-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 0 1-3-3V4.5a3 3 0 1 1 6 0v8.25a3 3 0 0 1-3 3Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceDubbing__labeltext__microphoneStopButton"
+            id="voiceDubbingstop"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="red"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceDubbing__labeltext__microphoneStopButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="features__voiceDubbing__labeltext__microphonePauseButton"
+            id="voiceDubbingpause"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceDubbing__labeltext__microphonePauseButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+              />
+            </svg>
+          </button>
+
+          <span class="features__voiceDubbing__labeltext__OR">OR</span>
+          <form id="voiceDubbingForm">
+            <label
+              for="voiceDubbingfile"
+              class="features__voiceDubbing__labeltext__uploadButton"
+              id="voiceDubbingSubmit"
+              >Upload</label
+            >
+            <input
+              id="voiceDubbingfile"
+              type="file"
+              name="voiceDubbingfile"
+              accept="audio/*"
+              class="display-none"
+            />
+          </form>
+        </div>
+
+        <div
+          id="voiceDubbingAudio"
+          class="features__voiceDubbing__audioFiles"
+        ></div>
+
+        <div class="features__voiceDubbing__border--bottom">
+          <div class="progress-container" id="voiceDubbingprogress-container">
+            <div class="progress-bar" id="voiceDubbingprogress-bar"></div>
+          </div>
+        </div>
+
+        <button class="features__voiceDubbing__flagsbutton">
+          <span class="fi-button fi-us"></span>
+        </button>
+
+        <div class="features__voiceDubbing__featuresLanguageButton">
+          <div
+            class="features__voiceDubbing__featuresLanguageButton__languageArea"
+          ></div>
+        </div>
+
+        <button class="features__voiceDubbing__speakersbutton">
+          <img
+            class="features__voiceDubbing__speakersbutton__img"
+            src="img/users/alien/alien-f-12.jpg"
+            alt=""
+          />
+        </button>
+
+        <div class="features__voiceDubbing__featuresSpeakersButton">
+          <div
+            class="features__voiceDubbing__featuresSpeakersButton__speakersArea"
+          ></div>
+        </div>
+
+        <div class="features__voiceDubbing__featuresPlayButton">
+          <div
+            class="features__voiceDubbing__featuresPlayButton__buttonArea"
+            id="voiceDubbingtextCharCount"
+          >
+            <audio
+              class="features__voiceDubbing__featuresPlayButton__buttonArea__audio"
+              id="voiceDubbingaudiofile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__voiceDubbing__featuresPlayButton__buttonArea__playbutton"
+              onclick="voiceDubbingtogglePlay()"
+            >
+              <embed
+                id="voiceDubbingplayAudioSvg"
+                class="features__voiceDubbing__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceDubbing__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="voiceDubbingDownloadAudio"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__voiceClonning" id="clonning">
+        <div class="features__voiceClonning__labeltext">
+          <button class="features__voiceClonning__labeltext__uploadButton">
+            Go To APP
+          </button>
+        </div>
+      </div>
+
+      <div class="features__videoTranslationWhiteArea" id="video">
+        <div class="features__videoTranslationWhiteArea__border--top"></div>
+        <div class="features__videoTranslationWhiteArea__STTUploadArea">
+          <button
+            class="features__videoTranslationWhiteArea__STTUploadArea__microphoneRecordButton"
+            id="recordVideo"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__videoTranslationWhiteArea__STTUploadArea__microphoneRecordButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9a2.25 2.25 0 0 0-2.25-2.25h-9A2.25 2.25 0 0 0 2.25 7.5v9a2.25 2.25 0 0 0 2.25 2.25Z"
+              />
+            </svg>
+          </button>
+
+          <button
+            class="features__videoTranslationWhiteArea__STTUploadArea__microphoneStopButton"
+            id="stopVideo"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="red"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__videoTranslationWhiteArea__STTUploadArea__microphoneStopButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5.25 7.5A2.25 2.25 0 0 1 7.5 5.25h9a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-9Z"
+              />
+            </svg>
+          </button>
+
+          <button
+            class="features__videoTranslationWhiteArea__STTUploadArea__microphonePauseButton"
+            id="pauseVideo"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__videoTranslationWhiteArea__STTUploadArea__microphonePauseButton__svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 5.25v13.5m-7.5-13.5v13.5"
+              />
+            </svg>
+          </button>
+
+          <span class="features__videoTranslationWhiteArea__STTUploadArea__OR"
+            >OR</span
+          >
+          <form id="VTform">
+            <label for="VTfile" id="VideoSubmit">Upload</label>
+
+            <input
+              id="VTfile"
+              type="file"
+              name="file"
+              accept="video/*"
+              class="display-none"
+            />
+          </form>
+        </div>
+
+        <div class="features__videoTranslationWhiteArea__audioFiles"></div>
+
+        <div class="features__videoTranslationWhiteArea__labeltext">
+          <video
+            id="VT"
+            class="features__videoTranslationWhiteArea__labeltext__text"
+            src=""
+            controls
+          >
+            <source src="" type="video/*" />
+            <track
+              src=""
+              kind="subtitles"
+              srclang="en"
+              label="English"
+              default
+            />
+          </video>
+        </div>
+
+        <div class="features__videoTranslationWhiteArea__border--bottom">
+          <div class="progress-container" id="VTprogress-container">
+            <div class="progress-bar" id="VTprogress-bar"></div>
+          </div>
+        </div>
+
+        <button class="features__videoTranslationWhiteArea__flagsbutton">
+          <span class="fi-button fi-us"></span>
+        </button>
+
+        <div
+          class="features__videoTranslationWhiteArea__featuresLanguageButton"
+        >
+          <div
+            class="features__videoTranslationWhiteArea__featuresLanguageButton__languageArea"
+          ></div>
+        </div>
+
+        <button class="features__videoTranslationWhiteArea__subtitlesButton">
+          <div
+            class="features__videoTranslationWhiteArea__featuresSubtitleButton__subtitleArea__subtitleButton__text"
+          >
+            Subtitle Type
+          </div>
+        </button>
+
+        <div
+          class="features__videoTranslationWhiteArea__featuresSubtitleButton"
+        >
+          <div
+            class="features__videoTranslationWhiteArea__featuresSubtitleButton__subtitleArea"
+          ></div>
+        </div>
+
+        <div class="features__videoTranslationWhiteArea__featuresPlayButton">
+          <div
+            class="features__videoTranslationWhiteArea__featuresPlayButton__buttonArea"
+            id="VTtextCharCount"
+          >
+            <button
+              class="features__videoTranslationWhiteArea__featuresPlayButton__buttonArea__playbutton"
+              id="VideoPlayButton"
+              onclick="VTtogglePlay()"
+            >
+              <embed
+                id="VTplaySvg"
+                class="features__videoTranslationWhiteArea__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__videoTranslationWhiteArea__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="VTdownload"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="features__voiceDesign" id="design">
+        <div class="features__voiceDesign__aiGenerateContent">
+          <textarea
+            class="features__voiceDesign__aiGenerateContent__aiGenerateTextArea"
+            name="inputtext"
+            id="inputVoiceDescriptionText"
+          >
+Thomas speaks moderately slowly in a sad tone with emphasis and high quality audio.</textarea
+          >
+        </div>
+
+        <div class="features__voiceDesign__border--top"></div>
+        <div class="features__voiceDesign__labeltext">
+          <textarea
+            maxlength="500"
+            placeholder="Type it to speech it"
+            id="voiceDesignInputTextArea"
+            class="features__voiceDesign__labeltext__text"
+            onkeyup="voiceDesignCharCount(this)"
+            oninput="voiceDesignCharCount(this)"
+          ></textarea>
+
+          <div class="wrapper">
+            <button id="voiceDesignBtn">Submit</button>
+          </div>
+        </div>
+
+        <div class="features__voiceDesign__border--bottom">
+          <div class="progress-container" id="voiceDesignProgress-container">
+            <div class="progress-bar" id="voiceDesignProgress-bar"></div>
+          </div>
+        </div>
+
+        <!--
+          <button class="features__voiceDesign__flagsbutton">
+            <span class="fi-button fi-us"></span>
+            <div
+              class="features__voiceDesign__featuresLanguageButton__languageArea__languageButton__text"
+            >
+              English
+            </div>
+          </button>
+        
+      <div class="features__voiceDesign__featuresLanguageButton">
+        <div
+          class="features__voiceDesign__featuresLanguageButton__languageArea"
+        ></div>
+      </div>
+      -->
+
+        <button class="features__voiceDesign__speakersbutton">
+          <img
+            class="features__voiceDesign__speakersbutton__img"
+            src="img/users/alien/alien-m-10.jpg"
+            alt=""
+          />
+          <div
+            class="features__voiceDesign__featuresSpeakersButton__speakersArea__speakersButton__text"
+          >
+            Thomas
+          </div>
+        </button>
+        <div class="features__voiceDesign__featuresSpeakersButton">
+          <div
+            class="features__voiceDesign__featuresSpeakersButton__speakersArea"
+          ></div>
+        </div>
+
+        <button class="features__voiceDesign__emotionsButton">
+          <div
+            class="features__voiceDesign__featuresEmotionButton__emotionArea__emotionButton__text"
+          >
+            Emotion
+          </div>
+        </button>
+
+        <div class="features__voiceDesign__featuresEmotionButton">
+          <div
+            class="features__voiceDesign__featuresEmotionButton__emotionArea"
+          ></div>
+        </div>
+        <!--
+       <button class="features__voiceDesign__noisesButton">
+         <div
+           class="features__voiceDesign__featuresNoisesButton__noiseArea__noiseButton__text"
+         >
+           Quality
+         </div>
+       </button>
+
+       <div class="features__voiceDesign__featuresNoisesButton">
+         <div
+           class="features__voiceDesign__featuresNoisesButton__noiseArea"
+         ></div>
+       </div>
+       -->
+
+        <div class="features__voiceDesign__featuresPlayButton">
+          <div
+            class="features__voiceDesign__featuresPlayButton__buttonArea"
+            id="textCharCount"
+          >
+            <span id="voiceDesignTextCount">0</span>/ 500
+
+            <audio
+              class="features__voiceDesign__featuresPlayButton__buttonArea__audio"
+              id="voiceDesignAudioFile"
+              controls
+            >
+              <source src="" type="audio/mpeg" />
+            </audio>
+
+            <button
+              class="features__voiceDesign__featuresPlayButton__buttonArea__playbutton"
+              onclick="voiceDesignTogglePlay()"
+            >
+              <embed
+                id="voiceDesignPlayAudioSvg"
+                class="features__voiceDesign__featuresPlayButton__buttonArea__playbutton__svg"
+                src="img/play-button.png"
+              />
+            </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="features__voiceDesign__featuresPlayButton__buttonArea__playbutton__downloadSVG"
+              id="voiceDesignDownloadAudio"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer__container--1">
+        <div class="footer__container--1__logo" id="footerLogo">
+          <embed
+            class="footer__container--1__logo__logoImg"
+            src="img/stop.png"
+            type=""
+          />
+          <a href="#" class="footer__container--1__logo__text">Audioly</a>
+        </div>
+        <!--
+         
+         <span class="footer__container--1__text">Incubated by</span>
+         
+         <embed
+           id="fasterCapitallogo"
+           class="footer__container--1__img"
+           src="img/faster_capital_logo.png"
+           type=""
+         />
+         -->
+        <span class="footer__container--1__copyrights"
+          >&copy; 2025 Audioly</span
+        >
+      </div>
+
+      <div class="footer__container--2">
+        <a class="footer__container--2__header" href="/studio">Studio</a>
+        <a class="footer__container--2__link" href="/voicelist">Voice List</a>
+        <a class="footer__container--2__link" href="/textToSpeech"
+          >Text To Speech</a
+        >
+        <a class="footer__container--2__link" href="/speechtotext"
+          >Speech To Text</a
+        >
+        <a class="footer__container--2__link" href="/voiceover">Voice Over</a>
+        <a class="footer__container--2__link" href="/voicecloning"
+          >Voice Cloning</a
+        >
+        <a class="footer__container--2__link" href="/voiceisolator"
+          >Voice Isolator</a
+        >
+        <a class="footer__container--2__link" href="/voicedesign"
+          >Voice Design</a
+        >
+        <a class="footer__container--2__link" href="/voicedubbing"
+          >Voice Dubbing</a
+        >
+        <a class="footer__container--2__link" href="/addvideosubtitle"
+          >Add Video Subtitle</a
+        >
+      </div>
+      <a href="#" class="footer__container--3">Pricing</a>
+      <a href="#" class="footer__container--4">contact us</a>
+    </footer>
+  </body>
+
+  <!---------------------------TTS--------------------------------------------->
+  <script src="js/homepage/TTS/flagsInsertion.js"></script>
+  <script src="js/homepage/speechToText/flagsInsertion.js"></script>
+  <script src="js/homepage/featuresBox.js"></script>
+  <script src="js/homepage/TTS/flagSelection.js"></script>
+  <script src="js/homepage/TTS/countText.js"></script>
+  <script src="js/homepage/TTS/aiGeneratedContent.js"></script>
+  <script src="js/homepage/TTS/ttsBoxGenerateSpeech.js"></script>
+  <script src="js/homepage/TTS/playPauseButton.js"></script>
+  <script src="js/homepage/TTS/speakers.js"></script>
+  <script src="js/homepage/TTS/speakerNameAssign.js"></script>
+  <script src="js/homepage/TTS/publicFigInjest.js"></script>
+  <script src="js/homepage/TTS/speed.js"></script>
+  <script src="js/homepage/TTS/searchBar.js"></script>
+  <script src="js/homepage/TTS/downloadAudio.js"></script>
+
+  <!---------------------------speechToText------------------------------------>
+  <script src="js/homepage/speechToText/recordAudio.js"></script>
+  <script src="js/homepage/speechToText/uploadAudioFile.js"></script>
+  <script src="js/homepage/speechToText/translate.js"></script>
+  <script src="js/homepage/speechToText/countCharSTT.js"></script>
+  <script src="js/homepage/speechToText/playPause.js"></script>
+  <script src="js/homepage/speechToText/flagSelection.js"></script>
+  <script src="js/homepage/speechToText/searchBar.js"></script>
+  <script src="js/homepage/speechToText/tooltip.js"></script>
+  <script src="js/homepage/speechToText/downloadSubtitle.js"></script>
+
+  <!---------------------------videoTranslation--------------------------------->
+  <script src="js/homepage/videoTranslation/playPauseVideo.js"></script>
+  <script src="js/homepage/videoTranslation/uploadVideos.js"></script>
+  <script src="js/homepage/videoTranslation/flagsInsertion.js"></script>
+  <script src="js/homepage/videoTranslation/selectSubtitleLang.js"></script>
+  <script src="js/homepage/videoTranslation/softHardSubtitle.js"></script>
+  <script src="js/homepage/videoTranslation/recordVideo.js"></script>
+  <script src="js/homepage/videoTranslation/searchBar.js"></script>
+  <script src="js/homepage/videoTranslation/downloadVideo.js"></script>
+
+  <!---------------------------voiceCleaning------------------------------------>
+  <script src="js/homepage/voiceCleaning/uploadAudio.js"></script>
+  <script src="js/homepage/voiceCleaning/VCrecordAudio.js"></script>
+  <script src="js/homepage/voiceCleaning/VCplayPause.js"></script>
+  <script src="js/homepage/voiceCleaning/downloadFile.js"></script>
+
+  <!---------------------------voiceChanger------------------------------------->
+  <script src="js/homepage/voiceChanger/flagsInsertion.js"></script>
+  <script src="js/homepage/voiceChanger/flagSelection.js"></script>
+  <script src="js/homepage/voiceChanger/speakers.js"></script>
+  <script src="js/homepage/voiceChanger/speakerNameAssign.js"></script>
+  <script src="js/homepage/voiceChanger/VchangerPlayPause.js"></script>
+  <script src="js/homepage/voiceChanger/uploadAudio.js"></script>
+  <script src="js/homepage/voiceChanger/searchBar.js"></script>
+  <script src="js/homepage/voiceChanger/recordAudio.js"></script>
+  <script src="js/homepage/voiceChanger/downloadFile.js"></script>
+
+  <!-----------------------------voiceDubbing------------------------------------->
+  <script src="js/homepage/voiceDubbing/flagsInsertion.js"></script>
+  <script src="js/homepage/voiceDubbing/flagSelection.js"></script>
+  <script src="js/homepage/voiceDubbing/speakers.js"></script>
+  <script src="js/homepage/voiceDubbing/speakerNameAssign.js"></script>
+  <script src="js/homepage/voiceDubbing/voiceDubbingPlayPause.js"></script>
+  <script src="js/homepage/voiceDubbing/uploadAudio.js"></script>
+  <script src="js/homepage/voiceDubbing/searchBar.js"></script>
+  <script src="js/homepage/voiceDubbing/recordAudio.js"></script>
+  <script src="js/homepage/voiceDubbing/downloadFile.js"></script>
+
+  <!-----------------------------voiceDesign-------------------------------------->
+  <script src="js/homepage/voiceDesign/flagsInsertion.js"></script>
+  <script src="js/homepage/voiceDesign/flagSelection.js"></script>
+
+  <!-- 
+  <script src="js/homepage/voiceDesign/searchBar.js"></script>
+  <script src="js/homepage/voiceDesign/audioQuality.js"></script>
+  -->
+  <script src="js/homepage/voiceDesign/countText.js"></script>
+  <script src="js/homepage/voiceDesign/playPauseButton.js"></script>
+  <script src="js/homepage/voiceDesign/speakers.js"></script>
+  <script src="js/homepage/voiceDesign/speakerNameAssign.js"></script>
+  <script src="js/homepage/voiceDesign/emotionChoice.js"></script>
+
+  <script src="js/homepage/voiceDesign/voiceDesignGenerateSpeech.js"></script>
+  <script src="js/homepage/voiceDesign/downloadAudio.js"></script>
+  <!--
+  <script src="js/homepage/voices/speakersInsertion.js"></script>
+  -->
+  <script src="js/homepage/playPauseVoices.js"></script>
+  <script src="js/homepage/redirection.js"></script>
+</html>

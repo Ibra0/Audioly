@@ -1,0 +1,632 @@
+.addvideosubtitle {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  grid-template-columns: 110rem auto;
+  grid-template-rows: 5rem 75rem auto;
+  border-left: solid 1px rgb(225, 225, 225);
+  height: 106.2%;
+  @media only screen and (max-width: 110rem) {
+    grid-template-columns: 100rem auto;
+  }
+  @media only screen and (max-width: 100rem) {
+    grid-template-columns: 95rem 33rem;
+  }
+  @media only screen and (max-width: 95rem) {
+    grid-template-columns: 85rem 30rem;
+  }
+  @media only screen and (max-width: 90rem) {
+    grid-template-columns: 82rem 30rem;
+  }
+  @media only screen and (max-width: 85rem) {
+    grid-template-columns: 75rem 29rem;
+  }
+  @media only screen and (max-width: 80rem) {
+    grid-template-columns: 70rem 25rem;
+  }
+  @media only screen and (max-width: 75rem) {
+    grid-template-columns: 65rem 22rem;
+  }
+  @media only screen and (max-width: 70rem) {
+    grid-template-columns: 60rem 20rem;
+  }
+  @media only screen and (max-width: 65rem) {
+    grid-template-columns: 55rem 16rem;
+  }
+  @media only screen and (max-width: 60rem) {
+    grid-template-columns: 60rem 0rem;
+  }
+  @media only screen and (max-width: 55rem) {
+    grid-template-columns: 55rem 0rem;
+  }
+  @media only screen and (max-width: 50rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  @media only screen and (max-width: 45rem) {
+    grid-template-columns: 50rem 0rem;
+  }
+  @media only screen and (max-width: 40rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  @media only screen and (max-width: 35rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  &__title {
+    grid-column: 1/-1;
+    grid-row: 1;
+    border-bottom: solid 1px rgb(225, 225, 225);
+    font-size: 2rem;
+    font-family: $font-logo;
+    padding-left: 2rem;
+    align-content: center;
+  }
+  &__studioAudioArea {
+    grid-row: 3;
+
+    grid-template-rows: 10rem auto;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    align-content: center;
+    align-items: center;
+    @media only screen and (max-width: 80rem) {
+      margin-right: 2rem;
+    }
+    @media only screen and (max-width: 75rem) {
+      margin-right: 2rem;
+    }
+
+    &__audio {
+      display: none;
+    }
+    &__playButton {
+      width: 3rem;
+      height: 3rem;
+      cursor: pointer;
+      fill: black;
+      margin-bottom: 6rem;
+      margin-top: 1rem;
+      translate: 50rem 0rem;
+      @media only screen and (max-width: 100rem) {
+        translate: 45rem 0rem;
+      }
+      @media only screen and (max-width: 95rem) {
+        translate: 40rem 0rem;
+      }
+      @media only screen and (max-width: 90rem) {
+        translate: 40rem 0rem;
+      }
+      @media only screen and (max-width: 80rem) {
+        translate: 35rem 0rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        translate: 27rem 0rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        translate: 0rem 0rem;
+      }
+
+      &__svg {
+        width: 3rem;
+        height: 3rem;
+      }
+    }
+    &__text {
+      font-size: 1.5rem;
+      font-family: $font-body;
+      margin-left: 1rem;
+      margin-right: 1rem;
+      @media only screen and (max-width: 50rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 45rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 40rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 35rem) {
+        display: none;
+      }
+    }
+    &__border {
+      width: 80%;
+      justify-self: center;
+
+      @media only screen and (max-width: 50rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 45rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 40rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 35rem) {
+        display: none;
+      }
+    }
+  }
+
+  &__studioVideoArea {
+    display: grid;
+    grid-row: 2;
+    //grid-template-rows: 10rem auto 7rem;
+    grid-template-rows: 10rem 5rem auto;
+    border-bottom: solid 1px rgb(229, 229, 229);
+
+    &__languageAndVoiceCloning {
+      grid-row: 1;
+      grid-column: 1;
+      display: flex;
+      gap: 2rem;
+      &__studioTTSLanguageButton {
+        padding: 1rem;
+        border: solid 1px rgb(235, 234, 234);
+        background-color: transparent;
+        border-radius: 1rem;
+        width: 25rem;
+        padding: 1rem;
+        height: 5rem;
+
+        display: flex;
+        align-self: center;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        cursor: pointer;
+        overflow-x: scroll;
+        outline: none;
+        margin-left: 8rem;
+        @media only screen and (max-width: 75rem) {
+          width: 20rem;
+          margin-left: 5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 20rem;
+          //margin-left: 1rem;
+        }
+        @media only screen and (max-width: 55rem) {
+          width: 20rem;
+          //margin-left: 28rem;
+        }
+        @media only screen and (max-width: 50rem) {
+          width: 18rem;
+          //margin-left: 20rem;
+        }
+        @media only screen and (max-width: 45rem) {
+          width: 15rem;
+          margin-left: 6rem;
+        }
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+        &__text {
+          font-size: 2;
+          font-family: $font-body;
+          font-weight: 500;
+        }
+        &:hover {
+          background-color: rgb(238, 238, 238);
+        }
+        &:focus {
+          border: solid 1px black;
+        }
+      }
+      &__studioSubtitleType {
+        padding: 1rem;
+        border: solid 1px rgb(235, 234, 234);
+        background-color: transparent;
+        border-radius: 1rem;
+        width: 25rem;
+        padding: 1rem;
+        height: 5rem;
+
+        display: flex;
+        align-self: center;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        cursor: pointer;
+        overflow-x: scroll;
+        outline: none;
+        //margin-left: 8rem;
+        @media only screen and (max-width: 75rem) {
+          width: 20rem;
+          //margin-left: 5rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          width: 20rem;
+          //margin-left: 1rem;
+        }
+        @media only screen and (max-width: 55rem) {
+          width: 20rem;
+          //margin-left: 28rem;
+        }
+        @media only screen and (max-width: 50rem) {
+          width: 18rem;
+          //margin-left: 20rem;
+        }
+        @media only screen and (max-width: 45rem) {
+          width: 15rem;
+          //margin-left: 6rem;
+        }
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+        &__text {
+          font-size: 2;
+          font-family: $font-body;
+          font-weight: 500;
+        }
+        &:hover {
+          background-color: rgb(238, 238, 238);
+        }
+        &:focus {
+          border: solid 1px black;
+        }
+      }
+    }
+
+    &__voiceClonningAudio {
+      display: flex;
+      align-self: center;
+      align-content: center;
+      align-items: center;
+      justify-self: center;
+      grid-row: 2;
+      &__microphoneRecordButton {
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+        display: flex;
+        align-self: center;
+        &__svg {
+          width: 4rem;
+          height: 4rem;
+          fill: rgb(255, 255, 255);
+          color: rgb(0, 0, 0);
+          //@media (max-width: 60rem) {
+          //  width: 2rem;
+          //  height: 2rem;
+          //}
+        }
+      }
+      &__microphoneStopButton {
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+        display: none;
+        align-self: center;
+        &__svg {
+          width: 4rem;
+          height: 4rem;
+          fill: rgb(255, 0, 0);
+          color: rgb(236, 0, 0);
+          //@media (max-width: 60rem) {
+          //  width: 2rem;
+          //  height: 2rem;
+          //}
+        }
+      }
+
+      &__microphonePauseButton {
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+        display: none;
+        align-self: center;
+        &__svg {
+          width: 4rem;
+          height: 4rem;
+          fill: rgb(255, 0, 0);
+          color: rgb(0, 0, 0);
+          //@media (max-width: 60rem) {
+          //  width: 2rem;
+          //  height: 2rem;
+          //}
+        }
+      }
+      &__microphoneButton:hover,
+      &__microphoneButton:active {
+        background-color: rgb(255, 248, 248);
+      }
+
+      &__OR {
+        font-size: 1.5rem;
+        font-weight: 500;
+        font-family: $font-body;
+        margin: 1rem;
+        margin-right: 1.5rem;
+      }
+      &__button {
+        border: none;
+        background-color: black;
+        color: #fff;
+        font-size: 1.5rem;
+        font-family: $font-body;
+        font-weight: 500;
+        height: 3rem;
+        border-radius: 1rem;
+        display: flex;
+        justify-self: center;
+        align-items: center;
+        padding: 1rem;
+        padding-left: 2rem;
+        cursor: pointer;
+        &:hover {
+          background-color: rgb(68, 67, 67);
+        }
+        &::after {
+          content: "";
+          width: 1.2rem;
+          height: 1.2rem;
+          //display: block;
+          border: 0.15rem solid transparent;
+          border-color: rgb(255, 251, 251);
+          border-radius: 50%;
+          animation: animate 0.7s linear infinite;
+          opacity: 0;
+          translate: -2.8rem 0;
+        }
+        &__loading {
+          color: transparent;
+        }
+        &__loading::after {
+          opacity: 1;
+        }
+      }
+      &__input {
+        display: none;
+      }
+    }
+
+    &__videoarea {
+      grid-row: 3;
+      grid-column: 1;
+      margin-right: 3rem;
+      width: 90rem;
+      height: 55rem;
+      align-self: start;
+      justify-self: center;
+      font-size: 1.8rem;
+      font-family: $font-body;
+      //border: solid 1px rgb(236, 236, 236);
+      border-radius: 2rem;
+      padding: 1rem;
+      outline: none;
+      resize: none;
+      margin-top: 1rem;
+      @media only screen and (max-width: 110rem) {
+        width: 80rem;
+      }
+      @media only screen and (max-width: 95rem) {
+        width: 75rem;
+      }
+      @media only screen and (max-width: 90rem) {
+        width: 70rem;
+      }
+      @media only screen and (max-width: 85rem) {
+        width: 65rem;
+      }
+      @media only screen and (max-width: 80rem) {
+        width: 60rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        width: 55rem;
+      }
+      @media only screen and (max-width: 70rem) {
+        width: 50rem;
+      }
+      @media only screen and (max-width: 65rem) {
+        width: 45rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        width: 40rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        width: 35rem;
+      }
+      &:focus {
+        border: solid 1px black;
+      }
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+    &__charCount {
+      grid-row: 3;
+      grid-column: 1;
+      color: rgb(118, 118, 118);
+      font-size: 1.3rem;
+      margin-left: 9rem;
+      font-family: $font-body;
+      @media only screen and (max-width: 65rem) {
+        margin-left: 4rem;
+      }
+    }
+    &__generateDownload {
+      display: flex;
+      grid-row: 3;
+      grid-column: 1;
+      gap: 1rem;
+      justify-self: end;
+      align-self: end;
+      margin-right: 12rem;
+      margin-bottom: 1rem;
+      &__downloadSVG {
+        width: 2.5rem;
+        height: 2.5rem;
+        border: none;
+        background-color: transparent;
+        justify-self: center;
+        //margin-left: 65rem;
+        color: rgb(193, 193, 193);
+        cursor: pointer;
+      }
+      &__button {
+        border: none;
+        background-color: black;
+        color: #fff;
+        font-size: 1.5rem;
+        font-family: $font-body;
+        //margin: 1rem;
+        height: 3rem;
+        border-radius: 1rem;
+        align-self: start;
+        align-content: center;
+        align-items: center;
+        display: flex;
+        justify-self: end;
+        justify-content: center;
+        justify-items: center;
+        //margin-right: 11rem;
+        padding: 1rem;
+        padding-left: 2rem;
+        &:hover {
+          background-color: rgb(68, 67, 67);
+        }
+        &::after {
+          content: "";
+          align-self: center;
+          width: 1.2rem;
+          height: 1.2rem;
+          //display: block;
+          border: 0.15rem solid transparent;
+          border-color: rgb(255, 251, 251);
+          border-radius: 50%;
+          animation: animate 0.7s linear infinite;
+          opacity: 0;
+          translate: -3.5rem 0;
+        }
+        &__loading {
+          color: transparent;
+        }
+        &__loading::after {
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  &__speaker {
+    border-left: solid 1px rgb(225, 225, 225);
+    grid-row: 2/-1;
+    display: grid;
+    //grid-template-rows: 40rem 35rem auto;
+    grid-template-rows: 70rem auto;
+    grid-template-columns: auto;
+    &__subtitleType {
+      grid-row: 1/-1;
+      //height: 34rem;
+      height: 100%;
+      //overflow-y: scroll;
+      //overflow-x: hidden;
+      margin-top: 1rem;
+      grid-row: 2;
+      border-bottom: solid 1px rgb(236, 234, 234);
+      display: flex;
+      flex-direction: column;
+
+      &__button {
+        height: 5rem;
+        margin: 1rem;
+        align-items: center;
+        border: none;
+        background-color: transparent;
+        border-radius: 1rem;
+        display: flex;
+        padding-left: 1rem;
+        gap: 1rem;
+        padding-right: 45rem;
+        padding: 1rem;
+        white-space: nowrap;
+        //translate: 0rem 5rem;
+        &__text {
+          font-size: 1.3rem;
+          font-family: $font-body;
+          font-weight: 500;
+          white-space: nowrap;
+        }
+        &:hover {
+          background-color: rgb(230, 229, 229);
+        }
+      }
+    }
+    &__languagesArea {
+      grid-row: 1/-1;
+      //height: 34rem;
+      height: 100%;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      margin-top: 1rem;
+      grid-row: 1;
+      border-bottom: solid 1px rgb(236, 234, 234);
+      display: flex;
+      flex-direction: column;
+      &__search {
+        width: 45rem;
+        height: fit-content;
+        border-radius: 1rem;
+        border: solid 1px rgb(236, 234, 234);
+        position: fixed;
+        background-color: #fff;
+        outline: none;
+        display: flex;
+        justify-self: start;
+        z-index: 100000;
+        margin-top: 1rem;
+        margin-left: 2rem;
+        padding: 1rem;
+        @media only screen and (max-width: 120rem) {
+          width: 35rem;
+        }
+        @media only screen and (max-width: 115rem) {
+          width: 30rem;
+        }
+        @media only screen and (max-width: 110rem) {
+          width: 25rem;
+        }
+        @media only screen and (max-width: 80rem) {
+          width: 20rem;
+        }
+        @media only screen and (max-width: 75rem) {
+          width: 15rem;
+        }
+        @media only screen and (max-width: 65rem) {
+          width: 10rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+      }
+
+      &__button {
+        height: 5rem;
+        margin: 1rem;
+        align-items: center;
+        border: none;
+        background-color: transparent;
+        border-radius: 1rem;
+        display: flex;
+        padding-left: 1rem;
+        gap: 1rem;
+        padding-right: 45rem;
+        padding: 1rem;
+        white-space: nowrap;
+        translate: 0rem 5rem;
+        &__text {
+          font-size: 1.3rem;
+          font-family: $font-body;
+          font-weight: 400;
+          white-space: nowrap;
+        }
+        &:hover {
+          background-color: rgb(230, 229, 229);
+        }
+      }
+    }
+  }
+}

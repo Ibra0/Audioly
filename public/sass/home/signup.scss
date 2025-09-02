@@ -1,0 +1,193 @@
+.login_header {
+  width: 100%;
+  height: 10rem;
+  display: grid;
+  grid-row: 1;
+  grid-column: 1/4;
+  grid-template-columns: auto;
+  grid-template-rows: 20rem auto;
+  justify-items: start;
+  align-items: center;
+  margin-bottom: 10rem;
+  @media (max-width: 60rem) {
+    margin-bottom: 0rem;
+  }
+  &__logo {
+    justify-self: center;
+    grid-row: 1;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  &__loginBody {
+    justify-self: center;
+
+    &__message {
+      font-size: 3rem;
+      font-family: $font-logo;
+      font-weight: 500;
+      margin-top: 0rem;
+      justify-self: center;
+    }
+
+    &__loginButtons {
+      margin-top: 0rem;
+      border-bottom: solid 1px lightgrey;
+      padding-bottom: 2rem;
+      max-width: 30rem;
+      &__button {
+        width: 30rem;
+        height: auto;
+        border: solid 1px black;
+        border-radius: 1rem;
+        outline: none;
+        padding: 1rem;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        justify-self: center;
+        justify-content: center;
+        cursor: pointer;
+        gap: 2rem;
+        white-space: nowrap;
+        padding: 1 3rem;
+        margin-top: 1rem;
+        margin-bottom: 2rem;
+        &:last-child {
+          margin-bottom: 3rem;
+        }
+        &:hover {
+          background-color: rgb(246, 244, 244);
+        }
+        &__text {
+          font-size: 1.5rem;
+          font-family: $font-body;
+        }
+        &__svg {
+          width: 3rem;
+          height: 3rem;
+        }
+      }
+
+      &__disclaimerText {
+        font-size: 1.2rem;
+        font-family: $font-body;
+
+        margin: 0 auto;
+        max-width: 30rem; // aligns with button width
+        line-height: 1.6;
+        word-break: break-word;
+
+        color: rgb(120, 120, 120); // optional: softer tone
+      }
+    }
+
+    &__emailAndPassword {
+      display: grid;
+      margin-top: 1rem;
+      &__emailField {
+        display: grid;
+        gap: 1rem;
+        margin-top: 2rem;
+        &__label {
+          font-size: 1.5rem;
+          font-family: $font-body;
+          font-weight: 400;
+          display: flex;
+          justify-content: space-between;
+          &__forgotPassword {
+            font-size: 1.2;
+            font-family: $font-body;
+            font-weight: 400;
+            color: rgb(154, 154, 154);
+            cursor: pointer;
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+        &__email {
+          outline: none;
+          border: solid 1px black;
+          border-radius: 1rem;
+          height: 4rem;
+          padding: 1rem;
+        }
+
+        &__svg {
+          width: 2rem;
+          height: 2rem;
+          cursor: pointer;
+          justify-self: end;
+          translate: -1rem -4rem;
+        }
+      }
+    }
+
+    &__loginButton {
+      display: grid;
+      width: 30rem;
+      height: 4rem;
+      border: none;
+      background-color: black;
+      color: white;
+      font-size: 1.5rem;
+      font-family: $font-body;
+      font-weight: 400;
+      justify-self: center;
+      border-radius: 1rem;
+      align-content: center;
+      margin-bottom: 2rem;
+      cursor: pointer;
+      &:hover {
+        background-color: rgb(94, 92, 92);
+      }
+    }
+
+    &__checkbox {
+      max-width: 30rem;
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2rem;
+      &__text {
+        font-size: 1.2rem;
+        font-family: $font-body;
+
+        margin: 0 auto;
+        max-width: 30rem; // aligns with button width
+        line-height: 1.2;
+        word-break: break-word;
+
+        color: rgb(120, 120, 120); // optional: softer tone
+      }
+      &__box {
+        accent-color: rgb(0, 0, 0);
+        border: solid 1px black;
+        border-radius: 1rem;
+        cursor: pointer;
+        width: auto;
+        height: auto;
+      }
+    }
+
+    &__signupNewAccount {
+      justify-self: center;
+      gap: 1rem;
+      display: flex;
+      font-size: 1.5rem;
+      font-family: $font-body;
+      font-weight: 400;
+      align-items: center;
+      &__signup {
+        color: black;
+        text-decoration-color: rgb(198, 196, 196);
+        font-size: 1.8rem;
+        &:hover {
+          text-decoration-color: black;
+          text-decoration-line: 5px;
+        }
+      }
+    }
+  }
+}

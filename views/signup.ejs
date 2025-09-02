@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="shortcut icon" type="image/png" href="img/stop.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="login_header">
+      <a class="login_header__logo font__logo" href="/homepage">AUDIOLY</a>
+      <div class="login_header__loginBody">
+        <div class="login_header__loginBody__message">Create an account</div>
+
+        <div class="login_header__loginBody__loginButtons">
+          <button class="login_header__loginBody__loginButtons__button">
+            <embed
+              src="img/google.png"
+              class="login_header__loginBody__loginButtons__button__svg"
+              type=""
+            />
+            <span class="login_header__loginBody__loginButtons__button__text"
+              >Sign up with Google</span
+            >
+          </button>
+
+          <span class="login_header__loginBody__loginButtons__disclaimerText"
+            >By clicking “Sign up with Google” I agree to the Terms of Service,
+            acknowledge Audioly's Privacy Policy, and consent to receive
+            updates, special offers, and promotional emails. I understand that I
+            can opt out at any time.</span
+          >
+        </div>
+
+        <form class="login_header__loginBody__emailAndPassword">
+          <div class="login_header__loginBody__emailAndPassword__emailField">
+            <label
+              class="login_header__loginBody__emailAndPassword__emailField__label"
+              for="email"
+              >Email</label
+            >
+            <input
+              class="login_header__loginBody__emailAndPassword__emailField__email"
+              autocomplete="email"
+              pattern="[^ @]*@[^ @]*"
+              type="email"
+              id="email"
+              placeholder="email"
+            />
+          </div>
+
+          <div class="login_header__loginBody__emailAndPassword__emailField">
+            <label
+              class="login_header__loginBody__emailAndPassword__emailField__label"
+              for="password"
+              >Password</label
+            >
+
+            <input
+              class="login_header__loginBody__emailAndPassword__emailField__email"
+              type="password"
+              id="password"
+              placeholder="password"
+            />
+
+            <div
+              class="login_header__loginBody__emailAndPassword__emailField__svg"
+              id="passwordEyeSvg"
+              onclick="toggleEyeIcon()"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="black"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                />
+              </svg>
+            </div>
+          </div>
+        </form>
+
+        <div class="login_header__loginBody__checkbox">
+          <input
+            id="marketingCheckBox"
+            type="checkbox"
+            class="login_header__loginBody__checkbox__box"
+          />
+          <span type="checkbox" class="login_header__loginBody__checkbox__text"
+            >I want to receive updates, special offers, and promotional emails.
+            I understand that I can opt out at any time.</span
+          >
+        </div>
+        <div class="login_header__loginBody__checkbox">
+          <input
+            id="termsCheckBox"
+            type="checkbox"
+            class="login_header__loginBody__checkbox__box"
+          />
+          <span type="checkbox" class="login_header__loginBody__checkbox__text"
+            >I agree to the Terms of Service, and acknowledge Audioly's Privacy
+            Policy</span
+          >
+        </div>
+        <button id="signup" class="login_header__loginBody__loginButton">
+          Sign up
+        </button>
+        <span class="login_header__loginBody__signupNewAccount"
+          >Already registered?
+          <a
+            class="login_header__loginBody__signupNewAccount__signup"
+            href="/login"
+            >sign in</a
+          >
+        </span>
+      </div>
+    </div>
+  </body>
+
+  <script src="js/homepage/login/login.js"></script>
+</html>

@@ -1,0 +1,86 @@
+{
+  "text": "Welcome to the Audioli Animatic Style Voice Platform. Please feel free to discover new features and our choices. Thanks.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 3.8200000000000003,
+      "text": "欢迎来到Audioli Animatic Style语音平台。",
+      "tokens": [
+        50365,
+        28566,
+        17699,
+        6912,
+        4511,
+        15591,
+        72,
+        9384,
+        21691,
+        2399,
+        27004,
+        5233,
+        255,
+        18034,
+        16716,
+        15433,
+        1543,
+        50556
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18185530390058244,
+      "compression_ratio": 0.9035087719298246,
+      "no_speech_prob": 3.548076762949215e-11
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.34,
+      "end": 8.14,
+      "text": "请随时发现新功能和我们的选择。",
+      "tokens": [
+        50582,
+        27908,
+        10673,
+        237,
+        15729,
+        28926,
+        20204,
+        12560,
+        32311,
+        8225,
+        12565,
+        15003,
+        1546,
+        2215,
+        231,
+        6852,
+        102,
+        1543,
+        50772
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18185530390058244,
+      "compression_ratio": 0.9035087719298246,
+      "no_speech_prob": 3.548076762949215e-11
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.72,
+      "end": 9.06,
+      "text": "谢谢。",
+      "tokens": [
+        50801,
+        19879,
+        1543,
+        50818
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.18185530390058244,
+      "compression_ratio": 0.9035087719298246,
+      "no_speech_prob": 3.548076762949215e-11
+    }
+  ],
+  "language": "zh"
+}

@@ -1,0 +1,27 @@
+//@use "node_modules/flag-icons/sass/flag-icons";
+@import "home/base";
+@import "home/typography";
+
+@import "home/header";
+@import "home/features";
+@import "home/voices";
+
+@import "studio/studio";
+@import "studio/voicelist";
+@import "studio/texttospeech";
+@import "studio/speechtotext";
+@import "studio/voiceover";
+@import "studio/voicecloning";
+@import "studio/voiceisolator";
+@import "studio/voicedesign";
+@import "studio/voicedubbing";
+@import "studio/addvideosubtitle";
+
+@import "home/footer";
+@import "home/animation";
+@import "home/canvas";
+@import "home/login";
+@import "home/signup";
+
+
+

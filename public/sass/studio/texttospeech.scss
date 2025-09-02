@@ -1,0 +1,640 @@
+.texttospeech {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  grid-template-columns: 110rem auto;
+  grid-template-rows: 5rem 10rem 65rem auto;
+  border-left: solid 1px rgb(225, 225, 225);
+  height: 106.2%;
+  @media only screen and (max-width: 110rem) {
+    grid-template-columns: 100rem auto;
+  }
+  @media only screen and (max-width: 100rem) {
+    grid-template-columns: 95rem 33rem;
+  }
+  @media only screen and (max-width: 95rem) {
+    grid-template-columns: 85rem 30rem;
+  }
+  @media only screen and (max-width: 90rem) {
+    grid-template-columns: 82rem 30rem;
+  }
+  @media only screen and (max-width: 85rem) {
+    grid-template-columns: 75rem 29rem;
+  }
+  @media only screen and (max-width: 80rem) {
+    grid-template-columns: 70rem 25rem;
+  }
+  @media only screen and (max-width: 75rem) {
+    grid-template-columns: 65rem 22rem;
+  }
+  @media only screen and (max-width: 70rem) {
+    grid-template-columns: 60rem 20rem;
+  }
+  @media only screen and (max-width: 65rem) {
+    grid-template-columns: 55rem 16rem;
+  }
+  @media only screen and (max-width: 60rem) {
+    grid-template-columns: 60rem 0rem;
+  }
+  @media only screen and (max-width: 55rem) {
+    grid-template-columns: 55rem 0rem;
+  }
+  @media only screen and (max-width: 50rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  @media only screen and (max-width: 45rem) {
+    grid-template-columns: 50rem 0rem;
+  }
+  @media only screen and (max-width: 40rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  @media only screen and (max-width: 35rem) {
+    grid-template-columns: 45rem 0rem;
+  }
+  &__title {
+    grid-column: 1/-1;
+    grid-row: 1;
+    border-bottom: solid 1px rgb(225, 225, 225);
+    font-size: 2rem;
+    font-family: $font-logo;
+    padding-left: 2rem;
+    align-content: center;
+  }
+  &__studioAudioArea {
+    grid-row: 4;
+
+    grid-template-rows: 10rem auto;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    align-content: center;
+    align-items: center;
+    @media only screen and (max-width: 80rem) {
+      margin-right: 2rem;
+    }
+    @media only screen and (max-width: 75rem) {
+      margin-right: 2rem;
+    }
+
+    &__audio {
+      display: none;
+    }
+    &__playButton {
+      width: 3rem;
+      height: 3rem;
+      cursor: pointer;
+      fill: black;
+      margin-bottom: 6rem;
+      margin-top: 1rem;
+      translate: 50rem 0rem;
+      @media only screen and (max-width: 100rem) {
+        translate: 45rem 0rem;
+      }
+      @media only screen and (max-width: 95rem) {
+        translate: 40rem 0rem;
+      }
+      @media only screen and (max-width: 90rem) {
+        translate: 40rem 0rem;
+      }
+      @media only screen and (max-width: 80rem) {
+        translate: 35rem 0rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        translate: 27rem 0rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        translate: 0rem 0rem;
+      }
+
+      &__svg {
+        width: 3rem;
+        height: 3rem;
+      }
+    }
+    &__text {
+      font-size: 1.5rem;
+      font-family: $font-body;
+      margin-left: 1rem;
+      margin-right: 1rem;
+      @media only screen and (max-width: 50rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 45rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 40rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 35rem) {
+        display: none;
+      }
+    }
+    &__border {
+      width: 80%;
+      justify-self: center;
+
+      @media only screen and (max-width: 50rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 45rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 40rem) {
+        display: none;
+      }
+      @media only screen and (max-width: 35rem) {
+        display: none;
+      }
+    }
+  }
+  &__studioTextArea {
+    display: grid;
+    grid-row: 3;
+    grid-template-rows: 10rem auto 7rem;
+    border-bottom: solid 1px rgb(229, 229, 229);
+    &__studioTTSLanguageButton {
+      grid-row: 1;
+      grid-column: 1;
+      padding: 1rem;
+      border: solid 1px rgb(235, 234, 234);
+      background-color: transparent;
+      border-radius: 1rem;
+      width: 25rem;
+      padding: 1rem;
+      height: 5rem;
+      margin-left: 10rem;
+      display: flex;
+      align-self: center;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      cursor: pointer;
+      overflow-x: scroll;
+      outline: none;
+      margin-left: 30rem;
+      @media only screen and (max-width: 75rem) {
+        width: 20rem;
+        margin-left: 28rem;
+      }
+      @media only screen and (max-width: 60rem) {
+        width: 20rem;
+        margin-left: 31rem;
+      }
+      @media only screen and (max-width: 55rem) {
+        width: 20rem;
+        margin-left: 28rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        width: 18rem;
+        margin-left: 20rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        width: 15rem;
+        margin-left: 23rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        width: 15rem;
+        margin-left: 20rem;
+      }
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      &__text {
+        font-size: 2;
+        font-family: $font-body;
+        font-weight: 500;
+      }
+      &:hover {
+        background-color: rgb(238, 238, 238);
+      }
+      &:focus {
+        border: solid 1px black;
+      }
+    }
+    &__studioTTSpeakerButton {
+      grid-row: 1;
+      grid-column: 1;
+      padding: 1rem;
+      border: solid 1px rgb(235, 234, 234);
+      background-color: transparent;
+      border-radius: 1rem;
+      width: 15rem;
+      height: 5rem;
+      margin-left: 10rem;
+      display: flex;
+      align-self: center;
+      align-items: center;
+      gap: 1rem;
+      cursor: pointer;
+      overflow-x: scroll;
+      outline: none;
+      @media only screen and (max-width: 75rem) {
+        margin-left: 3.5rem;
+      }
+      @media only screen and (max-width: 60rem) {
+        margin-left: 6rem;
+      }
+      @media only screen and (max-width: 55rem) {
+        margin-left: 3rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        margin-left: 8rem;
+      }
+      @media only screen and (max-width: 35rem) {
+        margin-left: 5rem;
+      }
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      &__img {
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+      }
+      &__text {
+        font-size: 2;
+        font-family: $font-body;
+        font-weight: 500;
+      }
+      &:hover {
+        background-color: rgb(238, 238, 238);
+      }
+      &:focus {
+        border: solid 1px black;
+      }
+    }
+
+    &__textarea {
+      grid-row: 2;
+      grid-column: 1;
+      margin-right: 3rem;
+      width: 90rem;
+      height: 45rem;
+      align-self: start;
+      justify-self: center;
+      font-size: 1.8rem;
+      font-family: $font-body;
+      border: solid 1px rgb(236, 236, 236);
+      border-radius: 1rem;
+      padding: 1rem;
+      outline: none;
+      resize: none;
+      margin-top: 1rem;
+      @media only screen and (max-width: 110rem) {
+        width: 80rem;
+      }
+      @media only screen and (max-width: 95rem) {
+        width: 75rem;
+      }
+      @media only screen and (max-width: 90rem) {
+        width: 70rem;
+      }
+      @media only screen and (max-width: 85rem) {
+        width: 65rem;
+      }
+      @media only screen and (max-width: 80rem) {
+        width: 60rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        width: 55rem;
+      }
+      @media only screen and (max-width: 70rem) {
+        width: 50rem;
+      }
+      @media only screen and (max-width: 65rem) {
+        width: 45rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        width: 40rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        width: 35rem;
+      }
+      &:focus {
+        border: solid 1px black;
+      }
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+    &__charCount {
+      grid-row: 3;
+      grid-column: 1;
+      color: rgb(118, 118, 118);
+      font-size: 1.3rem;
+      margin-left: 9rem;
+      font-family: $font-body;
+      @media only screen and (max-width: 65rem) {
+        margin-left: 4rem;
+      }
+    }
+    &__generateDownload {
+      display: flex;
+      grid-row: 3;
+      grid-column: 1;
+      gap: 1rem;
+      justify-self: end;
+      margin-right: 10rem;
+      &__downloadSVG {
+        width: 2.5rem;
+        height: 2.5rem;
+        border: none;
+        background-color: transparent;
+        justify-self: center;
+        //margin-left: 65rem;
+        color: rgb(193, 193, 193);
+        cursor: pointer;
+      }
+      &__button {
+        border: none;
+        background-color: black;
+        color: #fff;
+        font-size: 1.5rem;
+        font-family: $font-body;
+        //margin: 1rem;
+        height: 3rem;
+        border-radius: 1rem;
+        align-self: start;
+        align-content: center;
+        align-items: center;
+        display: flex;
+        justify-self: end;
+        justify-content: center;
+        justify-items: center;
+        //margin-right: 11rem;
+        padding: 1rem;
+        padding-left: 2rem;
+        &:hover {
+          background-color: rgb(68, 67, 67);
+        }
+        &::after {
+          content: "";
+          align-self: center;
+          width: 1.2rem;
+          height: 1.2rem;
+          //display: block;
+          border: 0.15rem solid transparent;
+          border-color: rgb(255, 251, 251);
+          border-radius: 50%;
+          animation: animate 0.7s linear infinite;
+          opacity: 0;
+          translate: -3.5rem 0;
+        }
+        &__loading {
+          color: transparent;
+        }
+        &__loading::after {
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  &__aiContentGenerator {
+    grid-row: 2;
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    &__svg {
+      width: 3rem;
+      height: 3rem;
+      fill: rgb(244, 185, 58);
+      stroke: rgb(244, 185, 58);
+      cursor: pointer;
+      margin-left: 1rem;
+      align-self: center;
+
+      //animation: spin 2s linear infinite; // Add this line
+    }
+    &__textArea {
+      width: 90rem;
+
+      border: solid 1px rgb(240, 240, 240);
+      outline: none;
+      padding: 1rem;
+      border-radius: 1rem;
+      font-size: 2rem;
+      font-family: $font-body;
+      resize: none;
+      @media only screen and (max-width: 100rem) {
+        width: 80rem;
+      }
+      @media only screen and (max-width: 95rem) {
+        width: 75rem;
+      }
+      @media only screen and (max-width: 90rem) {
+        width: 70rem;
+      }
+      @media only screen and (max-width: 85rem) {
+        width: 65rem;
+      }
+      @media only screen and (max-width: 80rem) {
+        width: 60rem;
+      }
+      @media only screen and (max-width: 75rem) {
+        width: 55rem;
+      }
+      @media only screen and (max-width: 70rem) {
+        width: 50rem;
+      }
+      @media only screen and (max-width: 65rem) {
+        width: 45rem;
+      }
+      @media only screen and (max-width: 50rem) {
+        width: 35rem;
+      }
+      @media only screen and (max-width: 45rem) {
+        width: 30rem;
+      }
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      &:focus {
+        border: solid 1px black;
+      }
+    }
+    &:focus {
+      border: solid 1px black;
+    }
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &__speaker {
+    border-left: solid 1px rgb(225, 225, 225);
+    grid-row: 2/-1;
+    display: grid;
+    //grid-template-rows: 40rem 35rem auto;
+    grid-template-rows: 40rem 45rem;
+    grid-template-columns: auto;
+
+    &__languagesArea {
+      grid-row: 2;
+      //height: 34rem;
+      height: 100%;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      margin-top: 1rem;
+      //border-bottom: solid 1px lightgray;
+
+      &__search {
+        width: 45rem;
+        height: fit-content;
+        border-radius: 1rem;
+        border: solid 1px rgb(236, 234, 234);
+        position: fixed;
+        background-color: #fff;
+        outline: none;
+        display: flex;
+        justify-self: start;
+        z-index: 100000;
+        margin-top: 1rem;
+        margin-left: 2rem;
+        padding: 1rem;
+        @media only screen and (max-width: 120rem) {
+          width: 35rem;
+        }
+        @media only screen and (max-width: 115rem) {
+          width: 30rem;
+        }
+        @media only screen and (max-width: 110rem) {
+          width: 25rem;
+        }
+        @media only screen and (max-width: 80rem) {
+          width: 20rem;
+        }
+        @media only screen and (max-width: 75rem) {
+          width: 15rem;
+        }
+        @media only screen and (max-width: 65rem) {
+          width: 10rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+      }
+      &__button {
+        height: 5rem;
+        margin: 1rem;
+
+        align-items: center;
+        border: none;
+        background-color: transparent;
+        border-radius: 1rem;
+        display: flex;
+        padding-left: 1rem;
+        gap: 1rem;
+
+        padding-right: 45rem;
+        translate: 0rem 5rem;
+        &__text {
+          font-size: 1.3rem;
+
+          font-family: $font-body;
+          font-weight: 500;
+          white-space: nowrap;
+        }
+        &:hover {
+          background-color: rgb(230, 229, 229);
+        }
+      }
+    }
+
+    &__speakerArea {
+      grid-row: 1;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      height: 40rem;
+      border-bottom: solid 1px rgb(235, 234, 234);
+      display: flex;
+      flex-direction: column;
+
+      &__search {
+        grid-row: 1;
+        width: 45rem;
+        height: fit-content;
+        background-color: #fff;
+        position: fixed;
+        border-radius: 1rem;
+        border: solid 1px rgb(236, 234, 234);
+        outline: none;
+        display: flex;
+        justify-self: start;
+        margin-left: 2rem;
+        margin-top: 1rem;
+        padding: 1rem;
+        z-index: 1000;
+        @media only screen and (max-width: 120rem) {
+          width: 35rem;
+        }
+        @media only screen and (max-width: 115rem) {
+          width: 30rem;
+        }
+        @media only screen and (max-width: 110rem) {
+          width: 25rem;
+        }
+        @media only screen and (max-width: 80rem) {
+          width: 20rem;
+        }
+        @media only screen and (max-width: 75rem) {
+          width: 15rem;
+        }
+        @media only screen and (max-width: 65rem) {
+          width: 10rem;
+        }
+        @media only screen and (max-width: 60rem) {
+          display: none;
+        }
+      }
+      &__button {
+        height: 5rem;
+        margin: 1rem;
+        align-items: center;
+        border: none;
+        background-color: transparent;
+        border-radius: 1rem;
+        display: flex;
+        padding-left: 1rem;
+        gap: 1rem;
+        padding-right: 45rem;
+        padding: 1rem;
+        white-space: nowrap;
+        translate: 0rem 5rem;
+        &__text {
+          font-size: 1.5rem;
+          font-family: $font-body;
+          font-weight: 500;
+          white-space: nowrap;
+        }
+        &:hover {
+          background-color: rgb(230, 229, 229);
+        }
+        &__img {
+          width: 3rem;
+          height: 3rem;
+          border-radius: 50%;
+        }
+      }
+    }
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+// Keyframe animation for the spinner
+@keyframes spinGenerateButton {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
