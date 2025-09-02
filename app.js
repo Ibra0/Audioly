@@ -37,69 +37,38 @@ app.use(
     useDefaults: false,
     directives: {
       defaultSrc: ["'self'"],
-
       connectSrc: ["'self'", "ws://127.0.0.1:*"],
 
       scriptSrc: [
         "'self'",
-        "https://cdnjs.cloudflare.com",
-        "'unsafe-inline'", // ⚠️ Use nonce-based approach in production
+        "https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"
       ],
 
       styleSrc: [
         "'self'",
         "fonts.googleapis.com",
+        "w3.org/*",
         "https://cdn.jsdelivr.net",
-        "https://cdnjs.cloudflare.com",
-        "'unsafe-inline'", // ⚠️ Use nonce-based approach in production
+        "https://cdnjs.cloudflare.com"
       ],
 
-      fontSrc: ["'self'", "fonts.gstatic.com", "https://cdnjs.cloudflare.com"],
+      fontSrc: [
+        "'self'",
+        "fonts.gstatic.com",
+        "https://cdnjs.cloudflare.com"
+      ],
 
-      imgSrc: ["'self'", "https://cdn.jsdelivr.net", "data:"],
+      imgSrc: [
+        "'self'",
+        "https://cdn.jsdelivr.net",
+        "data:"
+      ],
 
       upgradeInsecureRequests: [],
     },
   })
 );
 
-//app.use(
-//  helmet.contentSecurityPolicy({
-//    useDefaults: false,
-//    directives: {
-//      defaultSrc: ["'self'"],
-//      connectSrc: ["'self'", "ws://127.0.0.1:*"],
-//
-//      scriptSrc: [
-//        "'self'",
-//        "https://cdnjs.cloudflare.com/ajax/libs/axios/0.18.0/axios.min.js"
-//      ],
-//
-//      styleSrc: [
-//        "'self'",
-//        "fonts.googleapis.com",
-//        "w3.org/*",
-//        "https://cdn.jsdelivr.net",
-//        "https://cdnjs.cloudflare.com"
-//      ],
-//
-//      fontSrc: [
-//        "'self'",
-//        "fonts.gstatic.com",
-//        "https://cdnjs.cloudflare.com"
-//      ],
-//
-//      imgSrc: [
-//        "'self'",
-//        "https://cdn.jsdelivr.net",
-//        "data:"
-//      ],
-//
-//      upgradeInsecureRequests: [],
-//    },
-//  })
-//);
-//
 app.get("/.well-known/*", (req, res) => {
   res.status(404).end();
 });
